@@ -1,5 +1,17 @@
 # Architecture & maintenance
 
+## Maintaining this repo — which files to edit where
+
+| Files | Edit in | Why |
+|---|---|---|
+| `src/`, `configs/fsod_eval/`, `scripts/run_sam3_episode_package.py`, `scripts/ablate_dino_score_alpha.py`, `tests/` | **Development repo only** | Exported copies; hand-edits here are overwritten by the next export |
+| `README.md`, `REPRODUCING.md`, this file, `pyproject.toml`, `CITATION.cff`, `datasets/README.md`, `.github/` | **This repo (SAM3-FSOD)** | Public-repo-only files; the export never touches them |
+| `episode_packages/` | Development repo (Phase-4 strip/sanitise export) | Frozen benchmark data whose hashes must stay reproducible |
+
+Workflow: change code in the development repo → run the export script →
+review the diff here (`git diff`) → commit here. Never fix a bug by editing
+`src/` in this repo; the fix would silently vanish on the next export.
+
 ## Where this repo comes from
 
 SAM3-FSOD is a **one-way export** of the public core of a private development

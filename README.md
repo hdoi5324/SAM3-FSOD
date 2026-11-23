@@ -125,17 +125,20 @@ use `fsod-export-episode-packages` / `fsod-prepare-episode-packages`
 
 ## Citation
 
+A paper describing this method is in preparation (an arXiv preprint will be
+linked here on submission). Until then, please cite this repository:
+
 ```bibtex
-@article{sam3fsod2026,
-  title   = {SAM3-FSOD: Few-Shot Object Detection with SAM3 Exemplar Prompts and DINOv2 Score Refinement},
-  author  = {TODO},
-  journal = {TODO},
-  year    = {2026},
-  doi     = {TODO}
+@software{sam3fsod,
+  title  = {SAM3-FSOD: Few-Shot Object Detection with SAM3 Exemplar Prompts and DINOv2 Score Refinement},
+  author = {TODO},
+  url    = {TODO: add GitHub URL},
+  year   = {2026}
 }
 ```
 
 ## Licence
 
-Code: MIT (see `LICENSE`). SAM3 and DINOv2 are distributed under their own
-licences by Meta AI; dataset licences are described in `datasets/README.md`.
+TODO: licence to be chosen before public release. SAM3 and DINOv2 are
+distributed under their own licences by Meta AI; dataset licences are
+described in `datasets/README.md`.
