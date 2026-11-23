@@ -1121,7 +1121,7 @@ def run_benchmark_episodic(config: Dict[str, Any]) -> None:
         vocsplit_root = Path(
             dataset.get(
                 "vocsplit_root",
-                "/home/heather/phd_data/benchmarks/fsdet_vocsplit",
+                "datasets/fsdet_vocsplit",
             )
         ).expanduser().resolve()
         jobs = [
@@ -1134,7 +1134,7 @@ def run_benchmark_episodic(config: Dict[str, Any]) -> None:
         benchmark_root = Path(
             dataset.get(
                 "benchmark_root",
-                "/home/heather/phd_data/benchmarks/fss_sam3/data/PascalVOC",
+                "datasets/PascalVOC",
             )
         ).expanduser().resolve()
         jobs = [
