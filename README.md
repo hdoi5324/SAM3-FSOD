@@ -1,5 +1,12 @@
 # SAM3-FSOD
 
+<p align="center">
+    <img src="figs/SAM3-FSOD.png" width="100%"></a> <br>
+    Exemplar images are encoded and aggregated into class prompt tokens;
+    target images are detected with the SAM3 fusion encoder/decoder, then
+    DINOv2 score refinement and NMS produce the final detections.
+</p>
+
 Few-shot object detection (FSOD) with [SAM3](https://github.com/facebookresearch/sam3)
 exemplar prompts and DINOv2 prototype score refinement.
 
