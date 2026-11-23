@@ -495,6 +495,54 @@ def test_parse_dino_cfg_method_block_and_evaluate_override():
         _parse_dino_cfg({"dino": {"score_alpha": 1.5}})
 
 
+def test_norm_geometry_mask_polygon_and_bbox():
+    import numpy as np
+
+    from fsod_eval.dino_prototypes import norm_geometry_mask
+
+    poly = norm_geometry_mask(
+        width=10, height=10, polygon=[(0.0, 0.0), (0.5, 0.0), (0.5, 0.5), (0.0, 0.5)]
+    )
+    assert poly.sum() > 20
+    assert poly[9, 9] == 0
+    bbox = norm_geometry_mask(width=10, height=10, bbox=(0.5, 0.5, 0.5, 0.5))
+    assert bbox[9, 9] == 1
+    assert bbox[0, 0] == 0
+
+
+def test_build_prototypes_from_exemplar_dict(monkeypatch):
+    import torch
+    from PIL import Image
+
+    import fsod_eval.dino_prototypes as dp
+
+    def fake_feats(model, pil, *, device, target_long_side):
+        return torch.ones(1, 4, 2, 2)
+
+    monkeypatch.setattr(dp, "get_dinov2_features", fake_feats)
+    exemplars = {
+        7: {
+            "img1": [
+                [(0.0, 0.0, 0.5, 0.5)],  # bboxes
+                [(0.25, 0.25)],  # points
+                [],
+                [],
+                [[(0.0, 0.0), (0.5, 0.0), (0.5, 0.5), (0.0, 0.5)]],  # polygons
+                [],
+            ]
+        }
+    }
+    proto, labels = dp.build_prototypes_from_exemplar_dict(
+        exemplars,
+        object(),
+        device="cpu",
+        image_loader=lambda key: Image.new("RGB", (10, 10)),
+    )
+    assert labels == [7]
+    assert proto.shape == (4, 1)
+    assert float(proto.norm()) == pytest.approx(1.0, abs=1e-5)
+
+
 def test_fuse_sam3_dino_score_alpha_half_is_journal_default():
     import inspect
 

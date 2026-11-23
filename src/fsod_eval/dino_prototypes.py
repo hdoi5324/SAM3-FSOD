@@ -298,6 +298,93 @@ def support_ann_to_mask(
     return bbox_xywh_to_mask(bbox, height, width)
 
 
+def norm_geometry_mask(
+    *,
+    width: int,
+    height: int,
+    polygon: Any = None,
+    bbox: Any = None,
+    point: Any = None,
+) -> np.ndarray:
+    """Rasterize normalised polygon/bbox/point geometry to a binary mask.
+
+    Geometry is in relative (0..1) image coordinates: polygon vertices are
+    ``(x, y)`` pairs, bbox is ``(x, y, w, h)``, point is ``(x, y)`` (drawn as
+    a small disc, for point-only exemplars).
+    """
+    from PIL import Image as PILImage
+    from PIL import ImageDraw
+
+    img = PILImage.new("L", (int(width), int(height)), 0)
+    draw = ImageDraw.Draw(img)
+    if polygon:
+        pts = [(float(x) * width, float(y) * height) for x, y in polygon]
+        if len(pts) >= 3:
+            draw.polygon(pts, fill=1)
+            return np.asarray(img, dtype=np.uint8)
+    if bbox is not None:
+        x, y, w, h = (float(v) for v in bbox)
+        draw.rectangle(
+            [x * width, y * height, (x + w) * width, (y + h) * height], fill=1
+        )
+        return np.asarray(img, dtype=np.uint8)
+    if point is not None:
+        px, py = float(point[0]) * width, float(point[1]) * height
+        r = max(4.0, 0.01 * min(width, height))
+        draw.ellipse([px - r, py - r, px + r, py + r], fill=1)
+    return np.asarray(img, dtype=np.uint8)
+
+
+@torch.inference_mode()
+def build_prototypes_from_exemplar_dict(
+    exemplars_by_label_id: Mapping[Any, Mapping[str, Any]],
+    dino_model: torch.nn.Module,
+    *,
+    device: str | torch.device = "cuda",
+    target_long_side: int = DEFAULT_DINO_LONG_SIDE,
+    image_loader=None,
+) -> tuple[torch.Tensor, list[Any]]:
+    """Build DINO prototypes from a bot-style exemplar dict.
+
+    ``exemplars_by_label_id`` is ``{label_id: {media_key: six parallel lists
+    (bboxes, points, neg_*, polygons, neg_polygons)}}`` with normalised
+    geometry — the layout built by ``build_exemplars_by_label_id_from_df``
+    and consumed by SAM3 prompt encoding. ``image_loader(media_key) -> PIL``
+    defaults to ``sam3_exemplar.images.load_image`` (paths and URLs).
+    """
+    from collections import defaultdict
+
+    from sam3_exemplar.exemplar_data import parse_exemplar_media_fields
+
+    if image_loader is None:
+        from sam3_exemplar.images import load_image as image_loader  # type: ignore[assignment]
+
+    feats_by_cls: dict[Any, list[torch.Tensor]] = defaultdict(list)
+    for label_id, media_dict in exemplars_by_label_id.items():
+        for media_key, fields in media_dict.items():
+            bboxes, points, _nb, _np, polygons, _npoly = parse_exemplar_media_fields(fields)
+            n = max(len(points), len(bboxes), len(polygons))
+            if n == 0:
+                continue
+            pil = image_loader(media_key).convert("RGB")  # type: ignore[operator]
+            w, h = pil.size
+            feat_map = get_dinov2_features(
+                dino_model, pil, device=device, target_long_side=int(target_long_side)
+            )
+            for i in range(n):
+                mask = norm_geometry_mask(
+                    width=w,
+                    height=h,
+                    polygon=polygons[i] if i < len(polygons) else None,
+                    bbox=bboxes[i] if i < len(bboxes) else None,
+                    point=points[i] if i < len(points) else None,
+                )
+                vec = pool_features(feat_map, mask)
+                if vec is not None:
+                    feats_by_cls[label_id].append(vec.detach().cpu())
+    return build_prototypes(feats_by_cls, device=device)
+
+
 @torch.inference_mode()
 def build_prototypes_from_support_coco(
     support_coco: Mapping[str, Any],

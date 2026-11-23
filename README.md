@@ -126,7 +126,9 @@ use `fsod-export-episode-packages` / `fsod-prepare-episode-packages`
 ## Citation
 
 A paper describing this method is in preparation (an arXiv preprint will be
-linked here on submission). Until then, please cite this repository:
+linked here on submission). Until then, please cite this repository — see
+[`CITATION.cff`](CITATION.cff) (synced from the canonical repository) for the
+machine-readable citation:
 
 ```bibtex
 @software{sam3fsod,
@@ -139,6 +141,6 @@ linked here on submission). Until then, please cite this repository:
 
 ## Licence
 
-TODO: licence to be chosen before public release. SAM3 and DINOv2 are
-distributed under their own licences by Meta AI; dataset licences are
-described in `datasets/README.md`.
+Licensed under the Apache License, Version 2.0 (see `LICENSE`). SAM3 and
+DINOv2 are distributed under their own licences by Meta AI; dataset licences
+are described in `datasets/README.md`.
