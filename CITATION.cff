@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use SAM3-FSOD, please cite the accompanying paper."
+title: "SAM3-FSOD: Few-Shot Object Detection with SAM3 Exemplar Prompts and DINOv2 Score Refinement"
+type: software
+authors:
+  - name: "TODO"
+version: 0.1.0
+# doi: TODO (add after Zenodo/GitHub release)
+license: MIT

@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.idea/
+.DS_Store
+
+# Model checkpoints (download separately, see README)
+models/*.pt
+models/*.pth
+*.pt
+*.pth
+
+# Run outputs
+outputs/
+*.log
+nohup.out
+
+# Dataset images (annotations/episode packages are tracked; images are not)
+datasets/CDFSOD/
+datasets/*/images/
+episode_packages/*/images
+.env
+uv.lock

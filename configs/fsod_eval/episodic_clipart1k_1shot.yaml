@@ -1,0 +1,34 @@
+# Clipart1k multiclass FSOD — fixed 1-shot support + official test set.
+#
+# 20 VOC-style classes (ids 1–20). Bbox-only GT (no masks).
+# Support file already contains exactly 1 exemplar per class; one seed is enough.
+#
+#   python -m fsod_eval.cli -c configs/fsod_eval/episodic_clipart1k_1shot.yaml
+#   python -m fsod_eval.cli -c configs/fsod_eval/episodic_clipart1k_1shot.yaml \
+#     --set evaluate.max_test_images=20
+
+run_id: "clipart1k_1shot"
+output_dir: "./outputs/fsod_eval"
+
+dataset:
+  support_pool: "datasets/CDFSOD/clipart1k/annotations/1_shot.json"
+  test_gt: "datasets/CDFSOD/clipart1k/annotations/test.json"
+  images_dir: "datasets/CDFSOD/clipart1k"
+  support_image_subdir: "train"
+  test_image_subdir: "test"
+
+evaluate:
+  iou_types: [bbox]
+  k_shots: [1]
+  seeds: [0]
+  resume: true
+  support_geometry: "bbox"
+  # max_test_images: 20
+
+method_configs:
+  - configs/fsod_eval/method_sam3_mean_ex_embed_per_image.yaml
+
+wandb:
+  enabled: false
+  project: sam3-fsod
+  entity: null

@@ -1,0 +1,89 @@
+[build-system]
+requires = ["setuptools>=61.0,<81"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sam3-fsod"
+version = "0.1.0"
+description = "Few-shot object detection with SAM3 exemplar prompts and DINOv2 score refinement"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = { text = "MIT" }
+dependencies = [
+    "setuptools<81",
+    "numpy>=1.26,<2",
+    "pandas==2.2.3",
+    "pillow",
+    "matplotlib",
+    "einops",
+    "shapely",
+    "opencv-python-headless",
+    "sam3",
+    "timm>=1.0.17",
+    "tqdm",
+    "pyyaml",
+    "ftfy==6.1.1",
+    "regex",
+    "iopath>=0.1.10",
+    "typing_extensions",
+    "huggingface_hub",
+    "pycocotools",
+    "psutil",
+    "scikit-image",
+    "scikit-learn",
+    "requests",
+]
+
+[project.optional-dependencies]
+cu124 = ["torch", "torchvision"]
+cu128 = ["torch", "torchvision"]
+wandb = ["wandb"]
+
+[project.scripts]
+fsod-eval = "fsod_eval.cli:main"
+fsod-eval-split-verify = "fsod_eval.verify_split:main"
+fsod-prepare-episode-packages = "fsod_eval.prepare_episode_packages:main"
+fsod-export-episode-packages = "fsod_eval.export_episode_packages:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv]
+environments = [
+    "sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
+conflicts = [
+    [
+        { extra = "cu124" },
+        { extra = "cu128" },
+    ],
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+sam3 = { git = "https://github.com/facebookresearch/sam3" }
+torch = [
+    { index = "pytorch-cu124", extra = "cu124" },
+    { index = "pytorch-cu128", extra = "cu128" },
+]
+torchvision = [
+    { index = "pytorch-cu124", extra = "cu124" },
+    { index = "pytorch-cu128", extra = "cu128" },
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]

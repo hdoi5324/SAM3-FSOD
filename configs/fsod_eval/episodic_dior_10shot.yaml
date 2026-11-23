@@ -1,0 +1,35 @@
+# DIOR multiclass FSOD — fixed 10-shot support + official test set.
+#
+# 20 remote-sensing classes (ids 1–20). Bbox-only GT (no masks).
+# Support file already contains exactly 10 exemplars per class; one seed is enough.
+# Images live under train/new_train and test/new_test.
+#
+#   python -m fsod_eval.cli -c configs/fsod_eval/episodic_dior_10shot.yaml
+#   python -m fsod_eval.cli -c configs/fsod_eval/episodic_dior_10shot.yaml \
+#     --set evaluate.max_test_images=20
+
+run_id: "dior_10shot"
+output_dir: "./outputs/fsod_eval"
+
+dataset:
+  support_pool: "datasets/CDFSOD/DIOR/annotations/10_shot.json"
+  test_gt: "datasets/CDFSOD/DIOR/annotations/test.json"
+  images_dir: "datasets/CDFSOD/DIOR"
+  support_image_subdir: "train/new_train"
+  test_image_subdir: "test/new_test"
+
+evaluate:
+  iou_types: [bbox]
+  k_shots: [10]
+  seeds: [0]
+  resume: true
+  support_geometry: "bbox"
+  # max_test_images: 20
+
+method_configs:
+  - configs/fsod_eval/method_sam3_mean_ex_embed_per_image.yaml
+
+wandb:
+  enabled: false
+  project: sam3-fsod
+  entity: null

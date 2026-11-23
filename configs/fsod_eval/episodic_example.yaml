@@ -1,0 +1,35 @@
+# Episodic few-shot evaluation example (FsDet-style fixed support pool + test).
+#
+# Input: a full COCO GT file in COCO format (with segmentation if using segm AP).
+# Method configs: existing SAM3 YAML configs under configs/.
+#
+#   python -m fsod_eval.cli -c configs/fsod_eval/episodic_example.yaml
+#   python -m fsod_eval.cli -c ... --set evaluate.k_shots=[5] --set wandb.enabled=true
+
+run_id: "fsod_demo"
+output_dir: "./outputs/fsod_eval"
+
+dataset:
+  coco_gt: "datasets/example/annotations.json"
+  images_dir: "datasets/example/images"
+  # category_ids: [1]  # optional; filter multi-class COCO to one (or more) classes
+  support_image_frac: 0.3
+  split_seed: 0
+
+evaluate:
+  iou_types: [bbox, segm]
+  k_shots: [1, 5]
+  seeds: [0, 1, 2]
+  resume: true
+  # Optional TP/FP/FN at fixed score + IoU (same matching as coco-eval --fixed-threshold-eval)
+  # fixed_threshold_eval: true
+  # fixed_threshold_conf: 0.5
+  # iou_threshold_for_counts: 0.5
+
+method_configs:
+  - configs/fsod_eval/method_sam3_mean_ex_embed_per_image.yaml
+
+wandb:
+  enabled: false
+  project: sam3-fsod
+  entity: null

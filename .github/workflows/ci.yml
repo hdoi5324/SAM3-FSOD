@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: No private adapter references
+        run: |
+          if grep -rinE "squidle|sqapi|sqbot" src/ scripts/ configs/; then
+            echo "Private adapter reference leaked into public repo" >&2
+            exit 1
+          fi
+      - name: All Python files compile
+        run: python -m compileall -q src scripts tests
+      # Full unit tests need PyTorch + SAM3 (GPU optional) and are run locally:
+      #   uv sync --extra cu124 && uv run pytest tests/ -q
+      # A CPU-torch test job can be enabled once dependency resolution is pinned.

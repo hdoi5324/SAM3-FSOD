@@ -1,0 +1,35 @@
+# UODD multiclass FSOD — fixed 10-shot support + official test set.
+#
+# Classes: seacucumber (0), seaurchin (1), scallop (2). Bbox-only GT (no masks).
+# Support file already contains exactly 10 exemplars per class; one seed is enough.
+#
+#   python -m fsod_eval.cli -c configs/fsod_eval/episodic_uodd_10shot.yaml
+#   python -m fsod_eval.cli -c configs/fsod_eval/episodic_uodd_10shot.yaml \
+#     --set evaluate.max_test_images=20
+
+run_id: "uodd_10shot"
+output_dir: "./outputs/fsod_eval"
+
+dataset:
+  support_pool: "datasets/CDFSOD/UODD/annotations/10_shot.json"
+  test_gt: "datasets/CDFSOD/UODD/annotations/test.json"
+  images_dir: "datasets/CDFSOD/UODD"
+  # JSON file_name values are basenames under train/ and test/
+  support_image_subdir: "train"
+  test_image_subdir: "test"
+
+evaluate:
+  iou_types: [bbox]
+  k_shots: [10]
+  seeds: [0]
+  resume: true
+  support_geometry: "bbox"
+  # max_test_images: 20
+
+method_configs:
+  - configs/fsod_eval/ablations/method_baseline.yaml
+
+wandb:
+  enabled: false
+  project: sam3-fsod
+  entity: null

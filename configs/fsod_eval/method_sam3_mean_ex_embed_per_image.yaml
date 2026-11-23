@@ -1,0 +1,26 @@
+# Minimal SAM3 method config for fsod_eval.
+#
+# fsod_eval reads `device`, `sam3.*` and `dino.*` (see infer_episode.run_episode_inference).
+# Exemplars come from the episodic support split, not from exemplar_* / images_dir here.
+# K-shot is set in the episodic YAML (`evaluate.k_shots`), not `sam3.k_shot`.
+
+device: "cuda"
+
+sam3:
+  checkpoint_path: "./models/sam3.pt"
+  confidence_threshold: 0.1
+  combine_prompts: "mean_ex_embed_per_image"   # mean_ex_embed_per_image | mean_of_mean_ex_embed_per_image | all_ex_embeds | mean_of_all_ex_embeds | none
+  encode_text: true             # include text tower in prompt embedding
+  text_prompt: "visual"         # "visual" (default) | "class_name" | any literal string
+  use_img_pos_embed: true       # positional embed on visual prompt tokens
+  polygon_sample_points: 8
+  max_query_side: 1024         # downscale query longest side before set_image (VRAM)
+  max_masks_per_class: 200      # keep top-K scores per class before full-res upsample (COCO-style)
+  # sam_resolution: 1008      # optional; default 1008
+
+dino:
+  enabled: true
+  score_alpha: 0.5        # journal default; 1.0 = SAM3-only, 0.0 = DINO-only
+  model: dinov2_vitl14
+  long_side: 630
+  # device: auto           # follows SAM3 device; use cpu to save VRAM
