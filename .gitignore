@@ -20,6 +20,8 @@ nohup.out
 # Dataset images (annotations/episode packages are tracked; images are not)
 datasets/CDFSOD/
 datasets/*/images/
+# UTAS image link lists (may be signed/token URLs; used by scripts/download_utas_images.py)
+datasets/utas_sponges_20054/image_urls.*
 episode_packages/*/images
 .env
 uv.lock

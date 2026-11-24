@@ -29,20 +29,32 @@ already point at these locations.
 
 ## UTAS sponges (`utas_sponges_20054`)
 
-Annotations and images are obtained from Squidle (annotation set 20054).
-Place the COCO export as:
+The annotations are committed in this repo (exported from Squidle
+annotation set 20054):
 
 ```
 datasets/utas_sponges_20054/
-├── annotations/annotations_coco.json
-└── images/
+├── annotations/annotations_coco.json   # committed (790 images, 377 anns)
+└── images/                             # downloaded (see below, not in git)
 ```
 
+The images are hosted on Squidle and are not in git. To fetch them, save a
+list of download links for the set's media (a CSV with a `url` column, or a
+text file with one URL per line ending in the image file name) and run:
+
+```bash
+python scripts/download_utas_images.py --list ~/image_urls.csv
+```
+
+The script downloads exactly the images named in `annotations_coco.json`
+into `datasets/utas_sponges_20054/images/`, skips files already present
+(re-runs resume), and reports any annotated images still missing at the
+end. Don't commit the link list if the URLs are signed or carry tokens.
+
 `configs/fsod_eval/episodic_utas_sponges_20054.yaml` and the episode
-packages' `images_dir` (`datasets/utas_sponges_20054/images`) point at these
-locations; for single-package runs pass
+packages' `images_dir` (`datasets/utas_sponges_20054/images`) point at
+these locations; for single-package runs pass
 `--images-dir datasets/utas_sponges_20054/images`.
 
-TODO (Heather): add step-by-step Squidle export/download instructions here
-before public release — which set to export, COCO export options, and how
-to download the image files.
+TODO (Heather): document how to obtain the link list from Squidle
+(which export/media query produces per-image download URLs).
