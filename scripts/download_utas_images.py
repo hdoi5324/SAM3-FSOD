@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """Download the UTAS sponges (set 20054) images into datasets/utas_sponges_20054/images/.
 
-The images themselves are not in this repo (Squidle hosts them). This script
+The images themselves are not in this repo (they are hosted externally;
+see ``datasets/README.md``). This script
 takes a list of download links and fetches exactly the images named in the
 committed COCO annotations, so the result lines up with
 ``episode_packages/utas_sponges_20054/`` and
 ``configs/fsod_eval/episodic_utas_sponges_20054.yaml``.
 
 The link list defaults to the committed
-``datasets/utas_sponges_20054/media_collection.csv`` (Squidle media
-collection export; public IMOS S3 links in its ``path_best`` column, one row
+``datasets/utas_sponges_20054/media_collection.csv`` (media collection
+export; public IMOS S3 links in its ``path_best`` column, one row
 per annotated image), so a fresh clone can simply run the script with no
 arguments. Other lists are accepted too:
 
