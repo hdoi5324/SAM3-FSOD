@@ -1,10 +1,11 @@
 # SAM3-FSOD
 
 <p align="center">
-    <img src="figs/SAM3-FSOD.png" width="100%"></a> <br>
-    Exemplar images are encoded and aggregated into class prompt tokens;
-    target images are detected with the SAM3 fusion encoder/decoder, then
-    DINOv2 score refinement and NMS produce the final detections.
+    <img src="figs/graphical_abstract.png" width="100%" alt="Graphical abstract: SAM3 few-shot detections from exemplar examples are reviewed in the two-stage Detection Review Tool to produce annotated images"></a> <br>
+    Graphical abstract from the accompanying paper: exemplar examples prompt
+    the SAM3 few-shot detector, and its predicted detections are verified in
+    the two-stage <a href="https://github.com/hdoi5324/detection-review-tool">Detection Review Tool</a>
+    to produce the final annotated images.
 </p>
 
 Few-shot object detection (FSOD) with [SAM3](https://github.com/facebookresearch/sam3)
@@ -19,6 +20,13 @@ no training or fine-tuning required.
 > [ARCHITECTURE.md](ARCHITECTURE.md) for how the two are kept in sync.
 
 ## The method
+
+<p align="center">
+    <img src="figs/SAM3-FSOD.png" width="100%" alt="SAM3-FSOD method overview"></a> <br>
+    Exemplar images are encoded and aggregated into class prompt tokens;
+    target images are detected with the SAM3 fusion encoder/decoder, then
+    DINOv2 score refinement and NMS produce the final detections.
+</p>
 
 For each episode:
 
