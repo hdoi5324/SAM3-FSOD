@@ -1,0 +1,28 @@
+{
+  "mode": "fixed_support_pool_and_test",
+  "source": {
+    "support_pool": "datasets/CDFSOD/ArTaxOr/annotations/10_shot.json",
+    "test_gt": "datasets/CDFSOD/ArTaxOr/annotations/test.json",
+    "support_image_subdir": "train",
+    "test_image_subdir": "test"
+  },
+  "require_segmentation": false,
+  "n_support_images": 68,
+  "n_test_images": 1383,
+  "n_support_annotations": 70,
+  "n_test_annotations": 1628,
+  "support_segmentation_filter": {
+    "n_images_dropped_missing_segmentation": 0,
+    "n_annotations_on_dropped_images": 0,
+    "n_maskless_annotations_seen": 0,
+    "n_images_kept": 68,
+    "n_annotations_kept": 70
+  },
+  "test_segmentation_filter": {
+    "n_images_dropped_missing_segmentation": 0,
+    "n_annotations_on_dropped_images": 0,
+    "n_maskless_annotations_seen": 0,
+    "n_images_kept": 1383,
+    "n_annotations_kept": 1628
+  }
+}

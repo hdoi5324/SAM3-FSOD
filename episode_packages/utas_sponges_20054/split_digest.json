@@ -1,0 +1,15 @@
+{
+  "split_dir": "episode_packages/utas_sponges_20054/split",
+  "hashes": {
+    "support_pool.json": "636236890f5ec1f18ea01793c67c02ac7de3ed27883e01cfc614c809518702ff",
+    "test_gt.json": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+  },
+  "manifest": {
+    "split_seed": 42,
+    "support_image_frac": 0.3,
+    "n_support_images": 46,
+    "n_support_annotations": 112,
+    "n_test_images": 744,
+    "n_test_annotations": 268
+  }
+}

@@ -18,7 +18,7 @@ method configs that differ only in the text seed:
 | FISH | `configs/fsod_eval/episodic_fish_{1,5,10}shot.yaml` | `episode_packages/cdfsod_fish/` |
 | NEU-DET | `configs/fsod_eval/episodic_neu_det_{1,5,10}shot.yaml` | `episode_packages/cdfsod_neu_det/` |
 | UODD | `configs/fsod_eval/episodic_uodd_{1,5,10}shot.yaml` | `episode_packages/cdfsod_uodd/` |
-| UTAS sponges | *(to add with the package config)* | `episode_packages/utas_sponges_20054/` |
+| UTAS sponges | `configs/fsod_eval/episodic_utas_sponges_20054.yaml` | `episode_packages/utas_sponges_20054/` (k=1,5,10,15,20,30; seeds 42–46) |
 
 Example:
 

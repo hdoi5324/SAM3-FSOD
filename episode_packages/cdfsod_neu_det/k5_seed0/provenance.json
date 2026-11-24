@@ -1,0 +1,101 @@
+{
+  "schema": "fsod_eval_episode_package_v1",
+  "prepared_without_sam3": true,
+  "staging_dir": "episode_packages/cdfsod_neu_det/_staging",
+  "method": "sampled",
+  "k_shot": 5,
+  "seed": 0,
+  "split_seed": null,
+  "support_image_frac": null,
+  "category_ids": null,
+  "categories": [
+    {
+      "id": 1,
+      "name": "crazing",
+      "supercategory": "none"
+    },
+    {
+      "id": 2,
+      "name": "inclusion",
+      "supercategory": "none"
+    },
+    {
+      "id": 3,
+      "name": "patches",
+      "supercategory": "none"
+    },
+    {
+      "id": 4,
+      "name": "pitted_surface",
+      "supercategory": "none"
+    },
+    {
+      "id": 5,
+      "name": "rolled-in_scale",
+      "supercategory": "none"
+    },
+    {
+      "id": 6,
+      "name": "scratches",
+      "supercategory": "none"
+    }
+  ],
+  "cat_names_csv": "crazing,inclusion,patches,pitted_surface,rolled-in_scale,scratches",
+  "category_num": 6,
+  "ann_counts_by_category_id": {
+    "1": 5,
+    "2": 5,
+    "3": 5,
+    "4": 5,
+    "5": 5,
+    "6": 5
+  },
+  "n_support_annotations": 30,
+  "n_support_images": 30,
+  "n_test_images": 360,
+  "n_test_annotations": 834,
+  "support_has_segmentation_for_all_anns": false,
+  "images_dir": "datasets/CDFSOD/NEU-DET",
+  "hashes": {
+    "support.json": "4141af752906b223154dd6997e3110e35f6ec53076446a2b09c0dc1bd21235cc",
+    "test_gt.json": "38c75ebc355d0191e2fbf5b7820445d7dc9d80561b979a317778bac23f50e3ca"
+  },
+  "selected_ann_ids": [
+    1822,
+    2789,
+    832,
+    2140,
+    3313,
+    854,
+    2489,
+    2512,
+    1354,
+    2104,
+    643,
+    3219,
+    3544,
+    2961,
+    1157,
+    2401,
+    4053,
+    1960,
+    2761,
+    2823,
+    1548,
+    1572,
+    4158,
+    2282,
+    479,
+    4175,
+    795,
+    256,
+    2355,
+    1054
+  ],
+  "files": {
+    "support": "support.json",
+    "support_for_nttt": "support.json",
+    "test_gt": "test_gt.json",
+    "images_symlink": "images"
+  }
+}

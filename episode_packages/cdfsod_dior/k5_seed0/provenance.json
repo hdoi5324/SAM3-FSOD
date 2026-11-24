@@ -1,0 +1,255 @@
+{
+  "schema": "fsod_eval_episode_package_v1",
+  "prepared_without_sam3": true,
+  "staging_dir": "episode_packages/cdfsod_dior/_staging",
+  "method": "sampled",
+  "k_shot": 5,
+  "seed": 0,
+  "split_seed": null,
+  "support_image_frac": null,
+  "category_ids": null,
+  "categories": [
+    {
+      "id": 1,
+      "name": "Expressway-Service-area",
+      "supercategory": "none"
+    },
+    {
+      "id": 2,
+      "name": "Expressway-toll-station",
+      "supercategory": "none"
+    },
+    {
+      "id": 3,
+      "name": "airplane",
+      "supercategory": "none"
+    },
+    {
+      "id": 4,
+      "name": "airport",
+      "supercategory": "none"
+    },
+    {
+      "id": 5,
+      "name": "baseballfield",
+      "supercategory": "none"
+    },
+    {
+      "id": 6,
+      "name": "basketballcourt",
+      "supercategory": "none"
+    },
+    {
+      "id": 7,
+      "name": "bridge",
+      "supercategory": "none"
+    },
+    {
+      "id": 8,
+      "name": "chimney",
+      "supercategory": "none"
+    },
+    {
+      "id": 9,
+      "name": "dam",
+      "supercategory": "none"
+    },
+    {
+      "id": 10,
+      "name": "golffield",
+      "supercategory": "none"
+    },
+    {
+      "id": 11,
+      "name": "groundtrackfield",
+      "supercategory": "none"
+    },
+    {
+      "id": 12,
+      "name": "harbor",
+      "supercategory": "none"
+    },
+    {
+      "id": 13,
+      "name": "overpass",
+      "supercategory": "none"
+    },
+    {
+      "id": 14,
+      "name": "ship",
+      "supercategory": "none"
+    },
+    {
+      "id": 15,
+      "name": "stadium",
+      "supercategory": "none"
+    },
+    {
+      "id": 16,
+      "name": "storagetank",
+      "supercategory": "none"
+    },
+    {
+      "id": 17,
+      "name": "tenniscourt",
+      "supercategory": "none"
+    },
+    {
+      "id": 18,
+      "name": "trainstation",
+      "supercategory": "none"
+    },
+    {
+      "id": 19,
+      "name": "vehicle",
+      "supercategory": "none"
+    },
+    {
+      "id": 20,
+      "name": "windmill",
+      "supercategory": "none"
+    }
+  ],
+  "cat_names_csv": "Expressway-Service-area,Expressway-toll-station,airplane,airport,baseballfield,basketballcourt,bridge,chimney,dam,golffield,groundtrackfield,harbor,overpass,ship,stadium,storagetank,tenniscourt,trainstation,vehicle,windmill",
+  "category_num": 20,
+  "ann_counts_by_category_id": {
+    "1": 5,
+    "2": 5,
+    "3": 5,
+    "4": 5,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 5,
+    "9": 5,
+    "10": 5,
+    "11": 5,
+    "12": 5,
+    "13": 5,
+    "14": 5,
+    "15": 5,
+    "16": 5,
+    "17": 5,
+    "18": 5,
+    "19": 5,
+    "20": 5
+  },
+  "n_support_annotations": 100,
+  "n_support_images": 87,
+  "n_test_images": 5000,
+  "n_test_annotations": 28810,
+  "support_has_segmentation_for_all_anns": false,
+  "images_dir": "datasets/CDFSOD/DIOR",
+  "hashes": {
+    "support.json": "164418015c2f788147c53e44d537432618df192f6d973e277aefbf0381a823ab",
+    "test_gt.json": "b6bc0766d95b08139cac38a5778f072de2bcb5f76e7d884005f078065d02c7b7"
+  },
+  "selected_ann_ids": [
+    142229,
+    142226,
+    149958,
+    27676,
+    27675,
+    142119,
+    102388,
+    48236,
+    56568,
+    109750,
+    52532,
+    34462,
+    30595,
+    52533,
+    31795,
+    19050,
+    13851,
+    907,
+    62822,
+    109339,
+    147902,
+    80372,
+    80371,
+    31032,
+    63087,
+    10109,
+    145264,
+    113943,
+    117787,
+    137073,
+    148185,
+    145342,
+    5789,
+    42694,
+    148187,
+    109636,
+    11319,
+    26052,
+    109635,
+    26053,
+    73922,
+    34422,
+    23851,
+    33623,
+    94379,
+    141369,
+    96904,
+    105080,
+    32676,
+    148474,
+    36809,
+    142228,
+    7813,
+    142227,
+    97200,
+    34781,
+    102202,
+    8965,
+    8980,
+    34782,
+    3243,
+    45923,
+    120922,
+    45924,
+    55441,
+    16923,
+    6764,
+    61128,
+    16924,
+    35425,
+    142954,
+    40448,
+    25871,
+    14513,
+    40231,
+    23343,
+    37535,
+    11490,
+    17791,
+    11248,
+    122053,
+    96695,
+    11634,
+    151685,
+    122054,
+    999,
+    3758,
+    2410,
+    146380,
+    112220,
+    30118,
+    80210,
+    133268,
+    109883,
+    109884,
+    146642,
+    15602,
+    43468,
+    151191,
+    140829
+  ],
+  "files": {
+    "support": "support.json",
+    "support_for_nttt": "support.json",
+    "test_gt": "test_gt.json",
+    "images_symlink": "images"
+  }
+}

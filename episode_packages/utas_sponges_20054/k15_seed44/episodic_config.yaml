@@ -1,0 +1,29 @@
+dataset:
+  coco_gt: datasets/utas_sponges_20054/annotations/annotations_coco.json
+  images_dir: datasets/utas_sponges_20054/images
+  split_seed: 42
+  support_image_frac: 0.3
+evaluate:
+  iou_types:
+  - bbox
+  k_shots:
+  - 1
+  - 3
+  - 5
+  - 10
+  resume: true
+  seeds:
+  - 42
+  - 43
+  - 44
+  - 45
+  - 46
+  support_geometry: polygon
+method_configs:
+- configs/fsod_eval/method_sam3_mean_ex_embed_per_image.yaml
+output_dir: ./outputs/fsod_eval
+run_id: utas_sponges_20054
+wandb:
+  enabled: false
+  entity: null
+  project: sam3-fsod

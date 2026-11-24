@@ -1,0 +1,38 @@
+{
+  "schema": "fsod_eval_episode_packages_index_v1",
+  "dataset": "cdfsod_artaxor",
+  "n_packages": 3,
+  "packages": [
+    {
+      "k_shot": 10,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_artaxor/k10_seed0",
+      "cat_names_csv": "Araneae,Coleoptera,Diptera,Hemiptera,Hymenoptera,Lepidoptera,Odonata",
+      "support_sha256": "78abda56006b91b88d147d3f416738dc6e5f8d15ac388759a6a757c8cdc5b2b5",
+      "test_gt_sha256": "dd4312a3bb08d2427e661c8d4068cae6ddd6eb70f20cef6cb106126080011789"
+    },
+    {
+      "k_shot": 1,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_artaxor/k1_seed0",
+      "cat_names_csv": "Araneae,Coleoptera,Diptera,Hemiptera,Hymenoptera,Lepidoptera,Odonata",
+      "support_sha256": "00d7f459ff0baa4d4fd2a9ee936c4818f5a13f09f830c992e0b3cc4132e3416c",
+      "test_gt_sha256": "dd4312a3bb08d2427e661c8d4068cae6ddd6eb70f20cef6cb106126080011789"
+    },
+    {
+      "k_shot": 5,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_artaxor/k5_seed0",
+      "cat_names_csv": "Araneae,Coleoptera,Diptera,Hemiptera,Hymenoptera,Lepidoptera,Odonata",
+      "support_sha256": "e04db6c574ec4755422a850a48c76c75fe2c47d970f0a297081fff0c5397fcbc",
+      "test_gt_sha256": "dd4312a3bb08d2427e661c8d4068cae6ddd6eb70f20cef6cb106126080011789"
+    }
+  ],
+  "split_digest": {
+    "split_dir": "episode_packages/cdfsod_artaxor/split",
+    "hashes": {
+      "support_pool.json": "7fba8de86b8eb45e888c5adad93856e08f5614c00c0e78e5a8738b9c757215c1",
+      "test_gt.json": "8686384942e9fc847ce23235ca8bd0191fba184b7b2db961ebd576c7c0a4a808"
+    }
+  }
+}

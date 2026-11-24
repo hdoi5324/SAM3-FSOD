@@ -1,0 +1,38 @@
+{
+  "schema": "fsod_eval_episode_packages_index_v1",
+  "dataset": "cdfsod_dior",
+  "n_packages": 3,
+  "packages": [
+    {
+      "k_shot": 10,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_dior/k10_seed0",
+      "cat_names_csv": "Expressway-Service-area,Expressway-toll-station,airplane,airport,baseballfield,basketballcourt,bridge,chimney,dam,golffield,groundtrackfield,harbor,overpass,ship,stadium,storagetank,tenniscourt,trainstation,vehicle,windmill",
+      "support_sha256": "d3295057ea44eace6be03c6a7e5e8c84077d7d2b179e1df4e4b6b917756e333f",
+      "test_gt_sha256": "b6bc0766d95b08139cac38a5778f072de2bcb5f76e7d884005f078065d02c7b7"
+    },
+    {
+      "k_shot": 1,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_dior/k1_seed0",
+      "cat_names_csv": "Expressway-Service-area,Expressway-toll-station,airplane,airport,baseballfield,basketballcourt,bridge,chimney,dam,golffield,groundtrackfield,harbor,overpass,ship,stadium,storagetank,tenniscourt,trainstation,vehicle,windmill",
+      "support_sha256": "fbcf329ac0e6dd5461e206051b789c0277d0309d111ecf3f14bdc5bdaa3f31ee",
+      "test_gt_sha256": "b6bc0766d95b08139cac38a5778f072de2bcb5f76e7d884005f078065d02c7b7"
+    },
+    {
+      "k_shot": 5,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_dior/k5_seed0",
+      "cat_names_csv": "Expressway-Service-area,Expressway-toll-station,airplane,airport,baseballfield,basketballcourt,bridge,chimney,dam,golffield,groundtrackfield,harbor,overpass,ship,stadium,storagetank,tenniscourt,trainstation,vehicle,windmill",
+      "support_sha256": "164418015c2f788147c53e44d537432618df192f6d973e277aefbf0381a823ab",
+      "test_gt_sha256": "b6bc0766d95b08139cac38a5778f072de2bcb5f76e7d884005f078065d02c7b7"
+    }
+  ],
+  "split_digest": {
+    "split_dir": "episode_packages/cdfsod_dior/split",
+    "hashes": {
+      "support_pool.json": "ca2c37c5f61cf273c20c6c03afaf11aed64d77043868a8224a6e255570938fef",
+      "test_gt.json": "80c7ad49d9d615823f14f6fdc90ad412d76f64ac6d34de2164cff03db7c23edf"
+    }
+  }
+}

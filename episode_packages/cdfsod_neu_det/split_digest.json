@@ -1,0 +1,14 @@
+{
+  "split_dir": "episode_packages/cdfsod_neu_det/split",
+  "hashes": {
+    "support_pool.json": "2a8a9a3ad86fcd2e5f05d0cdfb34a9c6bef13153e5be3af2822b13ee3fd16be3",
+    "test_gt.json": "53080256eb3d236a5e6a8e0eac78e12964a355e3472bb3c9a413f7b4c5f37706"
+  },
+  "manifest": {
+    "mode": "fixed_support_pool_and_test",
+    "n_support_images": 60,
+    "n_support_annotations": 60,
+    "n_test_images": 360,
+    "n_test_annotations": 834
+  }
+}

@@ -27,7 +27,7 @@ evaluate:
   # max_test_images: 20
 
 method_configs:
-  - configs/fsod_eval/ablations/method_baseline.yaml
+  - configs/fsod_eval/method_sam3_mean_ex_embed_per_image.yaml
 
 wandb:
   enabled: false

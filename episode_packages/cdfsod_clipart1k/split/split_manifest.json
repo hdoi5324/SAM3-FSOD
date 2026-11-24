@@ -1,0 +1,28 @@
+{
+  "mode": "fixed_support_pool_and_test",
+  "source": {
+    "support_pool": "datasets/CDFSOD/clipart1k/annotations/10_shot.json",
+    "test_gt": "datasets/CDFSOD/clipart1k/annotations/test.json",
+    "support_image_subdir": "train",
+    "test_image_subdir": "test"
+  },
+  "require_segmentation": false,
+  "n_support_images": 171,
+  "n_test_images": 500,
+  "n_support_annotations": 197,
+  "n_test_annotations": 1526,
+  "support_segmentation_filter": {
+    "n_images_dropped_missing_segmentation": 0,
+    "n_annotations_on_dropped_images": 0,
+    "n_maskless_annotations_seen": 0,
+    "n_images_kept": 171,
+    "n_annotations_kept": 197
+  },
+  "test_segmentation_filter": {
+    "n_images_dropped_missing_segmentation": 0,
+    "n_annotations_on_dropped_images": 0,
+    "n_maskless_annotations_seen": 0,
+    "n_images_kept": 500,
+    "n_annotations_kept": 1526
+  }
+}

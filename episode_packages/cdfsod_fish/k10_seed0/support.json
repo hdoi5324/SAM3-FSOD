@@ -1,0 +1,205 @@
+{
+  "info": {},
+  "licenses": [],
+  "categories": [
+    {
+      "id": 1,
+      "name": "fish",
+      "supercategory": "none"
+    }
+  ],
+  "images": [
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 1419,
+      "file_name": "train/7398_F2_f000000.jpg"
+    },
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 1425,
+      "file_name": "train/7398_F2_f000011.jpg"
+    },
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 1880,
+      "file_name": "train/9870_Gerres_f000008.jpg"
+    },
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 1990,
+      "file_name": "train/9898_Acanthopagrus_palmaris_f000058.jpg"
+    },
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 2217,
+      "file_name": "train/9866_acanthopagrus_and_caranx_f000300.jpg"
+    },
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 2260,
+      "file_name": "train/9866_acanthopagrus_palmaris_f000101.jpg"
+    },
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 2296,
+      "file_name": "train/9866_acanthopagrus_palmaris_f000240.jpg"
+    },
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 2363,
+      "file_name": "train/9866_acanthopagrus_palmaris_f000406.jpg"
+    },
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 3218,
+      "file_name": "train/7426_F3_f000000.jpg"
+    },
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 3355,
+      "file_name": "train/7585_F1_f000458.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "iscrowd": 0,
+      "image_id": 2363,
+      "bbox": [
+        1370.0,
+        297.5,
+        248.00000000000003,
+        249.00000000000003
+      ],
+      "area": 61752.000000000015,
+      "category_id": 1,
+      "id": 9032
+    },
+    {
+      "iscrowd": 0,
+      "image_id": 3218,
+      "bbox": [
+        245.5,
+        458.0,
+        263.0,
+        328.0
+      ],
+      "area": 86264.0,
+      "category_id": 1,
+      "id": 11693
+    },
+    {
+      "iscrowd": 0,
+      "image_id": 1425,
+      "bbox": [
+        723.5,
+        529.0,
+        803.0,
+        260.0
+      ],
+      "area": 208780.0,
+      "category_id": 1,
+      "id": 4999
+    },
+    {
+      "iscrowd": 0,
+      "image_id": 2260,
+      "bbox": [
+        312.0,
+        416.0,
+        478.0,
+        260.0
+      ],
+      "area": 124280.0,
+      "category_id": 1,
+      "id": 8929
+    },
+    {
+      "iscrowd": 0,
+      "image_id": 1990,
+      "bbox": [
+        942.0,
+        259.0,
+        324.0,
+        216.0
+      ],
+      "area": 69984.0,
+      "category_id": 1,
+      "id": 8529
+    },
+    {
+      "iscrowd": 0,
+      "image_id": 2217,
+      "bbox": [
+        691.5,
+        375.5,
+        387.0,
+        213.0
+      ],
+      "area": 82431.0,
+      "category_id": 1,
+      "id": 8886
+    },
+    {
+      "iscrowd": 0,
+      "image_id": 1880,
+      "bbox": [
+        213.5,
+        439.0,
+        122.99999999999999,
+        62.0
+      ],
+      "area": 7625.999999999999,
+      "category_id": 1,
+      "id": 8419
+    },
+    {
+      "iscrowd": 0,
+      "image_id": 1419,
+      "bbox": [
+        234.5,
+        541.0,
+        827.0,
+        314.0
+      ],
+      "area": 259678.0,
+      "category_id": 1,
+      "id": 4993
+    },
+    {
+      "iscrowd": 0,
+      "image_id": 3355,
+      "bbox": [
+        977.0,
+        572.0,
+        276.0,
+        116.0
+      ],
+      "area": 32016.0,
+      "category_id": 1,
+      "id": 11915
+    },
+    {
+      "iscrowd": 0,
+      "image_id": 2296,
+      "bbox": [
+        408.0,
+        425.0,
+        306.0,
+        300.0
+      ],
+      "area": 91800.0,
+      "category_id": 1,
+      "id": 8965
+    }
+  ]
+}

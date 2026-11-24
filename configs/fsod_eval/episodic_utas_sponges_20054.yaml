@@ -1,0 +1,41 @@
+# UTAS sponges (annotation set 20054) episodic FSOD.
+# Four indicator morphospecies (Massive Purple, Fan Pink, Cup Yellow,
+# Cup Black Smooth) with polygon support annotations.
+# Support/test split is sampled from the single COCO export
+# (split_seed 42, 30% of annotated images form the support pool);
+# episode seeds 42-46 sample the K-shot support sets.
+#
+# Public layout (SAM3-FSOD): place the COCO export at
+#   datasets/utas_sponges_20054/annotations/annotations_coco.json
+#   datasets/utas_sponges_20054/images/
+# In this canonical repo the same files live under outputs/coco_20054/.
+#
+# Prepare packages (no GPU; from repo root):
+#   uv run fsod-prepare-episode-packages \
+#     -c configs/fsod_eval/episodic_utas_sponges_20054.yaml \
+#     --out-dir outputs/episode_packages/utas_sponges_20054 \
+#     --images-dir datasets/utas_sponges_20054/images
+
+run_id: "utas_sponges_20054"
+output_dir: "./outputs/fsod_eval"
+
+dataset:
+  coco_gt: "datasets/utas_sponges_20054/annotations/annotations_coco.json"
+  images_dir: "datasets/utas_sponges_20054/images"
+  split_seed: 42
+  support_image_frac: 0.3
+
+evaluate:
+  iou_types: [bbox]
+  k_shots: [1, 3, 5, 10, 15, 20, 30]
+  seeds: [42, 43, 44, 45, 46]
+  resume: true
+  support_geometry: "polygon"
+
+method_configs:
+  - configs/fsod_eval/method_sam3_mean_ex_embed_per_image.yaml
+
+wandb:
+  enabled: false
+  project: sam3-fsod
+  entity: null

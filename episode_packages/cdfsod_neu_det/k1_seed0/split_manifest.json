@@ -1,0 +1,28 @@
+{
+  "mode": "fixed_support_pool_and_test",
+  "source": {
+    "support_pool": "datasets/CDFSOD/NEU-DET/annotations/1_shot.json",
+    "test_gt": "datasets/CDFSOD/NEU-DET/annotations/test.json",
+    "support_image_subdir": "train",
+    "test_image_subdir": "test"
+  },
+  "require_segmentation": false,
+  "n_support_images": 6,
+  "n_test_images": 360,
+  "n_support_annotations": 6,
+  "n_test_annotations": 834,
+  "support_segmentation_filter": {
+    "n_images_dropped_missing_segmentation": 0,
+    "n_annotations_on_dropped_images": 0,
+    "n_maskless_annotations_seen": 0,
+    "n_images_kept": 6,
+    "n_annotations_kept": 6
+  },
+  "test_segmentation_filter": {
+    "n_images_dropped_missing_segmentation": 0,
+    "n_annotations_on_dropped_images": 0,
+    "n_maskless_annotations_seen": 0,
+    "n_images_kept": 360,
+    "n_annotations_kept": 834
+  }
+}

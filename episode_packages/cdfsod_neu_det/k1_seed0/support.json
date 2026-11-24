@@ -1,0 +1,154 @@
+{
+  "info": {},
+  "licenses": [],
+  "categories": [
+    {
+      "supercategory": "none",
+      "id": 1,
+      "name": "crazing"
+    },
+    {
+      "supercategory": "none",
+      "id": 2,
+      "name": "inclusion"
+    },
+    {
+      "supercategory": "none",
+      "id": 3,
+      "name": "patches"
+    },
+    {
+      "supercategory": "none",
+      "id": 4,
+      "name": "pitted_surface"
+    },
+    {
+      "supercategory": "none",
+      "id": 5,
+      "name": "rolled-in_scale"
+    },
+    {
+      "supercategory": "none",
+      "id": 6,
+      "name": "scratches"
+    }
+  ],
+  "images": [
+    {
+      "file_name": "train/crazing_146.jpg",
+      "id": 349,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "file_name": "train/inclusion_106.jpg",
+      "id": 361,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "file_name": "train/patches_62.jpg",
+      "id": 1387,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "file_name": "train/pitted_surface_177.jpg",
+      "id": 1741,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "file_name": "train/rolled-in_scale_14.jpg",
+      "id": 199,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "file_name": "train/scratches_281.jpg",
+      "id": 1002,
+      "width": 200,
+      "height": 200
+    }
+  ],
+  "annotations": [
+    {
+      "image_id": 349,
+      "bbox": [
+        43.0,
+        109.0,
+        52.0,
+        84.0
+      ],
+      "area": 4368.0,
+      "category_id": 1,
+      "id": 832,
+      "iscrowd": 0
+    },
+    {
+      "image_id": 361,
+      "bbox": [
+        75.0,
+        10.0,
+        51.0,
+        188.0
+      ],
+      "area": 9588.0,
+      "category_id": 2,
+      "id": 854,
+      "iscrowd": 0
+    },
+    {
+      "image_id": 1387,
+      "bbox": [
+        89.0,
+        34.0,
+        33.0,
+        92.0
+      ],
+      "area": 3036.0,
+      "category_id": 3,
+      "id": 3219,
+      "iscrowd": 0
+    },
+    {
+      "image_id": 1741,
+      "bbox": [
+        1.0,
+        13.0,
+        197.0,
+        177.0
+      ],
+      "area": 34869.0,
+      "category_id": 4,
+      "id": 4053,
+      "iscrowd": 0
+    },
+    {
+      "image_id": 199,
+      "bbox": [
+        98.0,
+        22.0,
+        50.0,
+        91.0
+      ],
+      "area": 4550.0,
+      "category_id": 5,
+      "id": 479,
+      "iscrowd": 0
+    },
+    {
+      "image_id": 1002,
+      "bbox": [
+        40.0,
+        16.0,
+        159.0,
+        25.0
+      ],
+      "area": 3975.0,
+      "category_id": 6,
+      "id": 2355,
+      "iscrowd": 0
+    }
+  ]
+}

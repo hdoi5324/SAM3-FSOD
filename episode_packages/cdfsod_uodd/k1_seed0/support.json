@@ -1,0 +1,88 @@
+{
+  "info": {},
+  "licenses": [],
+  "categories": [
+    {
+      "supercategory": "none",
+      "id": 0,
+      "name": "seacucumber"
+    },
+    {
+      "supercategory": "none",
+      "id": 1,
+      "name": "seaurchin"
+    },
+    {
+      "supercategory": "none",
+      "id": 2,
+      "name": "scallop"
+    }
+  ],
+  "images": [
+    {
+      "file_name": "train/003200.jpg",
+      "height": 300,
+      "width": 400,
+      "id": 3200
+    },
+    {
+      "file_name": "train/004437.jpg",
+      "height": 300,
+      "width": 400,
+      "id": 4437
+    },
+    {
+      "file_name": "train/004541.jpg",
+      "height": 300,
+      "width": 400,
+      "id": 4541
+    }
+  ],
+  "annotations": [
+    {
+      "area": 3135,
+      "iscrowd": 0,
+      "image_id": 4437,
+      "bbox": [
+        331,
+        120,
+        57,
+        55
+      ],
+      "category_id": 0,
+      "id": 13822,
+      "ignore": 0,
+      "segmentation": []
+    },
+    {
+      "area": 1365,
+      "iscrowd": 0,
+      "image_id": 4541,
+      "bbox": [
+        285,
+        38,
+        39,
+        35
+      ],
+      "category_id": 1,
+      "id": 14228,
+      "ignore": 0,
+      "segmentation": []
+    },
+    {
+      "area": 880,
+      "iscrowd": 0,
+      "image_id": 3200,
+      "bbox": [
+        275,
+        278,
+        40,
+        22
+      ],
+      "category_id": 2,
+      "id": 9625,
+      "ignore": 0,
+      "segmentation": []
+    }
+  ]
+}

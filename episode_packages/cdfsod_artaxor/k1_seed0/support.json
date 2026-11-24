@@ -1,0 +1,185 @@
+{
+  "info": {},
+  "licenses": [],
+  "categories": [
+    {
+      "supercategory": "none",
+      "id": 1,
+      "name": "Araneae"
+    },
+    {
+      "supercategory": "none",
+      "id": 2,
+      "name": "Coleoptera"
+    },
+    {
+      "supercategory": "none",
+      "id": 3,
+      "name": "Diptera"
+    },
+    {
+      "supercategory": "none",
+      "id": 4,
+      "name": "Hemiptera"
+    },
+    {
+      "supercategory": "none",
+      "id": 5,
+      "name": "Hymenoptera"
+    },
+    {
+      "supercategory": "none",
+      "id": 6,
+      "name": "Lepidoptera"
+    },
+    {
+      "supercategory": "none",
+      "id": 7,
+      "name": "Odonata"
+    }
+  ],
+  "images": [
+    {
+      "file_name": "train/ed39a65b7b13.jpg",
+      "height": 1536,
+      "width": 2048,
+      "id": 3
+    },
+    {
+      "file_name": "train/67287d34a25d.jpg",
+      "height": 1359,
+      "width": 2048,
+      "id": 4
+    },
+    {
+      "file_name": "train/a0c29bb96a2f.jpg",
+      "height": 537,
+      "width": 773,
+      "id": 6
+    },
+    {
+      "file_name": "train/4ce4f90d6028.jpg",
+      "height": 1315,
+      "width": 1875,
+      "id": 2
+    },
+    {
+      "file_name": "train/8656b5119454.jpg",
+      "height": 2048,
+      "width": 1536,
+      "id": 7
+    },
+    {
+      "file_name": "train/a08a9cd7e39f.jpg",
+      "height": 1508,
+      "width": 2048,
+      "id": 5
+    },
+    {
+      "file_name": "train/72d1994416bf.jpg",
+      "height": 1479,
+      "width": 1972,
+      "id": 1
+    }
+  ],
+  "annotations": [
+    {
+      "id": 4,
+      "area": 144280.50416171225,
+      "iscrowd": 0,
+      "image_id": 3,
+      "bbox": [
+        910.7126436781609,
+        529.6551724137931,
+        304.55172413793105,
+        473.7471264367816
+      ],
+      "category_id": 1,
+      "ignore": 0
+    },
+    {
+      "id": 2,
+      "area": 1539178.9067159612,
+      "iscrowd": 0,
+      "image_id": 4,
+      "bbox": [
+        220.18470020675397,
+        150.20619158878506,
+        1496.1268090971744,
+        1028.7757009345794
+      ],
+      "category_id": 2,
+      "ignore": 0
+    },
+    {
+      "id": 3,
+      "area": 60971.208985592864,
+      "iscrowd": 0,
+      "image_id": 6,
+      "bbox": [
+        198.1778084079945,
+        133.7255859375,
+        247.1895244658856,
+        246.6577380952381
+      ],
+      "category_id": 3,
+      "ignore": 0
+    },
+    {
+      "id": 1,
+      "area": 277787.22917302407,
+      "iscrowd": 0,
+      "image_id": 2,
+      "bbox": [
+        742.2413793103449,
+        380.7535951327434,
+        550.8620689655172,
+        504.2772861356932
+      ],
+      "category_id": 4,
+      "ignore": 0
+    },
+    {
+      "id": 5,
+      "area": 1767367.9904875145,
+      "iscrowd": 0,
+      "image_id": 7,
+      "bbox": [
+        188.32183908045977,
+        160.8582375478927,
+        1112.2758620689654,
+        1588.9655172413793
+      ],
+      "category_id": 5,
+      "ignore": 0
+    },
+    {
+      "id": 7,
+      "area": 1518851.008932769,
+      "iscrowd": 0,
+      "image_id": 5,
+      "bbox": [
+        413.6981664315938,
+        166.11111111111111,
+        1353.2976022566995,
+        1122.3333333333333
+      ],
+      "category_id": 6,
+      "ignore": 0
+    },
+    {
+      "id": 6,
+      "area": 1272131.6597246483,
+      "iscrowd": 0,
+      "image_id": 1,
+      "bbox": [
+        324.8271028037383,
+        275.2967289719626,
+        1341.927570093458,
+        947.9883177570093
+      ],
+      "category_id": 7,
+      "ignore": 0
+    }
+  ]
+}

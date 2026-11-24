@@ -1,0 +1,38 @@
+{
+  "schema": "fsod_eval_episode_packages_index_v1",
+  "dataset": "cdfsod_fish",
+  "n_packages": 3,
+  "packages": [
+    {
+      "k_shot": 10,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_fish/k10_seed0",
+      "cat_names_csv": "fish",
+      "support_sha256": "96bff4a66e683d79b06a15be095a19ff183566f57b55d050381ed6ae2210c6cb",
+      "test_gt_sha256": "3438c8edf987d5cf651dc71facca95f5451cf5f126fc4b24598d4b913b4ee63c"
+    },
+    {
+      "k_shot": 1,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_fish/k1_seed0",
+      "cat_names_csv": "fish",
+      "support_sha256": "663219b588b66164ac5d658ad32d945f501ce3c9bc8526d9805ebc52ab86ffa1",
+      "test_gt_sha256": "3438c8edf987d5cf651dc71facca95f5451cf5f126fc4b24598d4b913b4ee63c"
+    },
+    {
+      "k_shot": 5,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_fish/k5_seed0",
+      "cat_names_csv": "fish",
+      "support_sha256": "9e77696adca7a0a68178a7c3cc1e8220d5d2ac9fea67374f521eb9d6e658de10",
+      "test_gt_sha256": "3438c8edf987d5cf651dc71facca95f5451cf5f126fc4b24598d4b913b4ee63c"
+    }
+  ],
+  "split_digest": {
+    "split_dir": "episode_packages/cdfsod_fish/split",
+    "hashes": {
+      "support_pool.json": "232e5f6a35350517173ac6910e42fb7f02fb8d24410061a4e137e03cd8f1acc9",
+      "test_gt.json": "c7ffa5dd6f18286c7e5ef58617fa258366582ad711f0b0515e728798dbe618f0"
+    }
+  }
+}

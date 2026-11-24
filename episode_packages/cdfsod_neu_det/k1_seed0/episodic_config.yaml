@@ -1,0 +1,23 @@
+dataset:
+  images_dir: datasets/CDFSOD/NEU-DET
+  support_image_subdir: train
+  support_pool: datasets/CDFSOD/NEU-DET/annotations/1_shot.json
+  test_gt: datasets/CDFSOD/NEU-DET/annotations/test.json
+  test_image_subdir: test
+evaluate:
+  iou_types:
+  - bbox
+  k_shots:
+  - 1
+  resume: true
+  seeds:
+  - 0
+  support_geometry: bbox
+method_configs:
+- configs/fsod_eval/method_sam3_mean_ex_embed_per_image.yaml
+output_dir: ./outputs/fsod_eval
+run_id: neu_det_1shot
+wandb:
+  enabled: false
+  entity: null
+  project: sam3-fsod

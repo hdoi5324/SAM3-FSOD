@@ -1,0 +1,38 @@
+{
+  "schema": "fsod_eval_episode_packages_index_v1",
+  "dataset": "cdfsod_uodd",
+  "n_packages": 3,
+  "packages": [
+    {
+      "k_shot": 10,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_uodd/k10_seed0",
+      "cat_names_csv": "seacucumber,seaurchin,scallop",
+      "support_sha256": "06bac00c7bca62fabe01b57d1ccca8f39b9632cb2929155a9a33933761eab39e",
+      "test_gt_sha256": "60f9f599b1479fd3764f5aca333711ba1c645cf349022e37e1f54bf911ecabdf"
+    },
+    {
+      "k_shot": 1,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_uodd/k1_seed0",
+      "cat_names_csv": "seacucumber,seaurchin,scallop",
+      "support_sha256": "b07dc358c37200cac186d0a826240bb38261c18da31bbd67a042476f5f5cb6cd",
+      "test_gt_sha256": "60f9f599b1479fd3764f5aca333711ba1c645cf349022e37e1f54bf911ecabdf"
+    },
+    {
+      "k_shot": 5,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_uodd/k5_seed0",
+      "cat_names_csv": "seacucumber,seaurchin,scallop",
+      "support_sha256": "8858d678a52e931f14af5c5e19be3833020693700dc76eb8248ebdaaaad5f436",
+      "test_gt_sha256": "60f9f599b1479fd3764f5aca333711ba1c645cf349022e37e1f54bf911ecabdf"
+    }
+  ],
+  "split_digest": {
+    "split_dir": "episode_packages/cdfsod_uodd/split",
+    "hashes": {
+      "support_pool.json": "e70d9279df91145f46ff250f6892c8d23df6f6d5ee0a9096b83be8602d386554",
+      "test_gt.json": "a0169e8b08513acd3097c911cff1a5cd3e65db18514abed1ac8635d7de659dcc"
+    }
+  }
+}

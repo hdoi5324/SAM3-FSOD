@@ -1,0 +1,38 @@
+{
+  "schema": "fsod_eval_episode_packages_index_v1",
+  "dataset": "cdfsod_neu_det",
+  "n_packages": 3,
+  "packages": [
+    {
+      "k_shot": 10,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_neu_det/k10_seed0",
+      "cat_names_csv": "crazing,inclusion,patches,pitted_surface,rolled-in_scale,scratches",
+      "support_sha256": "086de6a9b47661ff90c86556af395141f3c914d8f6c824a3ce339c2a0cf590ad",
+      "test_gt_sha256": "38c75ebc355d0191e2fbf5b7820445d7dc9d80561b979a317778bac23f50e3ca"
+    },
+    {
+      "k_shot": 1,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_neu_det/k1_seed0",
+      "cat_names_csv": "crazing,inclusion,patches,pitted_surface,rolled-in_scale,scratches",
+      "support_sha256": "546f130ad95ba2dbe10a0e88edfb5f81bf1bdf86e5d3271135b9e1312e4741c3",
+      "test_gt_sha256": "38c75ebc355d0191e2fbf5b7820445d7dc9d80561b979a317778bac23f50e3ca"
+    },
+    {
+      "k_shot": 5,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_neu_det/k5_seed0",
+      "cat_names_csv": "crazing,inclusion,patches,pitted_surface,rolled-in_scale,scratches",
+      "support_sha256": "4141af752906b223154dd6997e3110e35f6ec53076446a2b09c0dc1bd21235cc",
+      "test_gt_sha256": "38c75ebc355d0191e2fbf5b7820445d7dc9d80561b979a317778bac23f50e3ca"
+    }
+  ],
+  "split_digest": {
+    "split_dir": "episode_packages/cdfsod_neu_det/split",
+    "hashes": {
+      "support_pool.json": "2a8a9a3ad86fcd2e5f05d0cdfb34a9c6bef13153e5be3af2822b13ee3fd16be3",
+      "test_gt.json": "53080256eb3d236a5e6a8e0eac78e12964a355e3472bb3c9a413f7b4c5f37706"
+    }
+  }
+}

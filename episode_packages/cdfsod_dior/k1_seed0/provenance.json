@@ -1,0 +1,175 @@
+{
+  "schema": "fsod_eval_episode_package_v1",
+  "prepared_without_sam3": true,
+  "staging_dir": "episode_packages/cdfsod_dior/_staging",
+  "method": "sampled",
+  "k_shot": 1,
+  "seed": 0,
+  "split_seed": null,
+  "support_image_frac": null,
+  "category_ids": null,
+  "categories": [
+    {
+      "id": 1,
+      "name": "Expressway-Service-area",
+      "supercategory": "none"
+    },
+    {
+      "id": 2,
+      "name": "Expressway-toll-station",
+      "supercategory": "none"
+    },
+    {
+      "id": 3,
+      "name": "airplane",
+      "supercategory": "none"
+    },
+    {
+      "id": 4,
+      "name": "airport",
+      "supercategory": "none"
+    },
+    {
+      "id": 5,
+      "name": "baseballfield",
+      "supercategory": "none"
+    },
+    {
+      "id": 6,
+      "name": "basketballcourt",
+      "supercategory": "none"
+    },
+    {
+      "id": 7,
+      "name": "bridge",
+      "supercategory": "none"
+    },
+    {
+      "id": 8,
+      "name": "chimney",
+      "supercategory": "none"
+    },
+    {
+      "id": 9,
+      "name": "dam",
+      "supercategory": "none"
+    },
+    {
+      "id": 10,
+      "name": "golffield",
+      "supercategory": "none"
+    },
+    {
+      "id": 11,
+      "name": "groundtrackfield",
+      "supercategory": "none"
+    },
+    {
+      "id": 12,
+      "name": "harbor",
+      "supercategory": "none"
+    },
+    {
+      "id": 13,
+      "name": "overpass",
+      "supercategory": "none"
+    },
+    {
+      "id": 14,
+      "name": "ship",
+      "supercategory": "none"
+    },
+    {
+      "id": 15,
+      "name": "stadium",
+      "supercategory": "none"
+    },
+    {
+      "id": 16,
+      "name": "storagetank",
+      "supercategory": "none"
+    },
+    {
+      "id": 17,
+      "name": "tenniscourt",
+      "supercategory": "none"
+    },
+    {
+      "id": 18,
+      "name": "trainstation",
+      "supercategory": "none"
+    },
+    {
+      "id": 19,
+      "name": "vehicle",
+      "supercategory": "none"
+    },
+    {
+      "id": 20,
+      "name": "windmill",
+      "supercategory": "none"
+    }
+  ],
+  "cat_names_csv": "Expressway-Service-area,Expressway-toll-station,airplane,airport,baseballfield,basketballcourt,bridge,chimney,dam,golffield,groundtrackfield,harbor,overpass,ship,stadium,storagetank,tenniscourt,trainstation,vehicle,windmill",
+  "category_num": 20,
+  "ann_counts_by_category_id": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1,
+    "16": 1,
+    "17": 1,
+    "18": 1,
+    "19": 1,
+    "20": 1
+  },
+  "n_support_annotations": 20,
+  "n_support_images": 20,
+  "n_test_images": 5000,
+  "n_test_annotations": 28810,
+  "support_has_segmentation_for_all_anns": false,
+  "images_dir": "datasets/CDFSOD/DIOR",
+  "hashes": {
+    "support.json": "fbcf329ac0e6dd5461e206051b789c0277d0309d111ecf3f14bdc5bdaa3f31ee",
+    "test_gt.json": "b6bc0766d95b08139cac38a5778f072de2bcb5f76e7d884005f078065d02c7b7"
+  },
+  "selected_ann_ids": [
+    149958,
+    142119,
+    34462,
+    13851,
+    63087,
+    117787,
+    145342,
+    11319,
+    73922,
+    148474,
+    97200,
+    8980,
+    3243,
+    35425,
+    40231,
+    11248,
+    96695,
+    3758,
+    133268,
+    140829
+  ],
+  "files": {
+    "support": "support.json",
+    "support_for_nttt": "support.json",
+    "test_gt": "test_gt.json",
+    "images_symlink": "images"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "fsod_eval_episode_package_v1",
+  "prepared_without_sam3": true,
+  "staging_dir": "episode_packages/cdfsod_uodd/_staging",
+  "method": "sampled",
+  "k_shot": 5,
+  "seed": 0,
+  "split_seed": null,
+  "support_image_frac": null,
+  "category_ids": null,
+  "categories": [
+    {
+      "id": 0,
+      "name": "seacucumber",
+      "supercategory": "none"
+    },
+    {
+      "id": 1,
+      "name": "seaurchin",
+      "supercategory": "none"
+    },
+    {
+      "id": 2,
+      "name": "scallop",
+      "supercategory": "none"
+    }
+  ],
+  "cat_names_csv": "seacucumber,seaurchin,scallop",
+  "category_num": 3,
+  "ann_counts_by_category_id": {
+    "0": 5,
+    "1": 5,
+    "2": 5
+  },
+  "n_support_annotations": 15,
+  "n_support_images": 13,
+  "n_test_images": 506,
+  "n_test_annotations": 3218,
+  "support_has_segmentation_for_all_anns": false,
+  "images_dir": "datasets/CDFSOD/UODD",
+  "hashes": {
+    "support.json": "8858d678a52e931f14af5c5e19be3833020693700dc76eb8248ebdaaaad5f436",
+    "test_gt.json": "60f9f599b1479fd3764f5aca333711ba1c645cf349022e37e1f54bf911ecabdf"
+  },
+  "selected_ann_ids": [
+    3176,
+    3159,
+    13822,
+    12016,
+    12644,
+    14228,
+    8108,
+    8354,
+    5701,
+    14518,
+    1390,
+    9625,
+    10325,
+    1401,
+    14895
+  ],
+  "files": {
+    "support": "support.json",
+    "support_for_nttt": "support.json",
+    "test_gt": "test_gt.json",
+    "images_symlink": "images"
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "schema": "fsod_eval_episode_package_v1",
+  "prepared_without_sam3": true,
+  "staging_dir": "episode_packages/cdfsod_clipart1k/_staging",
+  "method": "sampled",
+  "k_shot": 5,
+  "seed": 0,
+  "split_seed": null,
+  "support_image_frac": null,
+  "category_ids": null,
+  "categories": [
+    {
+      "id": 1,
+      "name": "sheep",
+      "supercategory": "none"
+    },
+    {
+      "id": 2,
+      "name": "chair",
+      "supercategory": "none"
+    },
+    {
+      "id": 3,
+      "name": "boat",
+      "supercategory": "none"
+    },
+    {
+      "id": 4,
+      "name": "bottle",
+      "supercategory": "none"
+    },
+    {
+      "id": 5,
+      "name": "diningtable",
+      "supercategory": "none"
+    },
+    {
+      "id": 6,
+      "name": "sofa",
+      "supercategory": "none"
+    },
+    {
+      "id": 7,
+      "name": "cow",
+      "supercategory": "none"
+    },
+    {
+      "id": 8,
+      "name": "motorbike",
+      "supercategory": "none"
+    },
+    {
+      "id": 9,
+      "name": "car",
+      "supercategory": "none"
+    },
+    {
+      "id": 10,
+      "name": "aeroplane",
+      "supercategory": "none"
+    },
+    {
+      "id": 11,
+      "name": "cat",
+      "supercategory": "none"
+    },
+    {
+      "id": 12,
+      "name": "train",
+      "supercategory": "none"
+    },
+    {
+      "id": 13,
+      "name": "person",
+      "supercategory": "none"
+    },
+    {
+      "id": 14,
+      "name": "bicycle",
+      "supercategory": "none"
+    },
+    {
+      "id": 15,
+      "name": "pottedplant",
+      "supercategory": "none"
+    },
+    {
+      "id": 16,
+      "name": "bird",
+      "supercategory": "none"
+    },
+    {
+      "id": 17,
+      "name": "dog",
+      "supercategory": "none"
+    },
+    {
+      "id": 18,
+      "name": "bus",
+      "supercategory": "none"
+    },
+    {
+      "id": 19,
+      "name": "tvmonitor",
+      "supercategory": "none"
+    },
+    {
+      "id": 20,
+      "name": "horse",
+      "supercategory": "none"
+    }
+  ],
+  "cat_names_csv": "sheep,chair,boat,bottle,diningtable,sofa,cow,motorbike,car,aeroplane,cat,train,person,bicycle,pottedplant,bird,dog,bus,tvmonitor,horse",
+  "category_num": 20,
+  "ann_counts_by_category_id": {
+    "1": 5,
+    "2": 5,
+    "3": 5,
+    "4": 5,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 5,
+    "9": 5,
+    "10": 5,
+    "11": 5,
+    "12": 5,
+    "13": 5,
+    "14": 5,
+    "15": 5,
+    "16": 5,
+    "17": 5,
+    "18": 5,
+    "19": 5,
+    "20": 5
+  },
+  "n_support_annotations": 100,
+  "n_support_images": 92,
+  "n_test_images": 500,
+  "n_test_annotations": 1526,
+  "support_has_segmentation_for_all_anns": false,
+  "images_dir": "datasets/CDFSOD/clipart1k",
+  "hashes": {
+    "support.json": "082466fa3fe9610b00d1c5c32d7321cdb742d8d2b82391a3178395ee76764584",
+    "test_gt.json": "20897977a5c280479fe842b19f63caa2feabfd47dfb612dde5ca4ae12d721ce8"
+  },
+  "selected_ann_ids": [
+    2769,
+    2768,
+    228,
+    932,
+    931,
+    54,
+    447,
+    341,
+    851,
+    998,
+    527,
+    454,
+    1012,
+    623,
+    1006,
+    2632,
+    160,
+    2709,
+    510,
+    289,
+    1610,
+    600,
+    183,
+    1611,
+    997,
+    1088,
+    1157,
+    1206,
+    1516,
+    1156,
+    312,
+    83,
+    1062,
+    959,
+    710,
+    230,
+    515,
+    775,
+    2550,
+    2210,
+    137,
+    505,
+    394,
+    581,
+    704,
+    971,
+    2326,
+    972,
+    973,
+    56,
+    13,
+    240,
+    3102,
+    1890,
+    1123,
+    116,
+    691,
+    620,
+    53,
+    272,
+    16,
+    514,
+    327,
+    681,
+    236,
+    1097,
+    186,
+    1835,
+    1279,
+    852,
+    1961,
+    2065,
+    850,
+    153,
+    301,
+    459,
+    802,
+    801,
+    509,
+    180,
+    2049,
+    2042,
+    2353,
+    3147,
+    2977,
+    506,
+    366,
+    367,
+    871,
+    2252,
+    201,
+    448,
+    902,
+    983,
+    2458,
+    2721,
+    2181,
+    907,
+    2679,
+    300
+  ],
+  "files": {
+    "support": "support.json",
+    "support_for_nttt": "support.json",
+    "test_gt": "test_gt.json",
+    "images_symlink": "images"
+  }
+}

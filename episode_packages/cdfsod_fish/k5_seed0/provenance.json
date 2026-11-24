@@ -1,0 +1,46 @@
+{
+  "schema": "fsod_eval_episode_package_v1",
+  "prepared_without_sam3": true,
+  "staging_dir": "episode_packages/cdfsod_fish/_staging",
+  "method": "sampled",
+  "k_shot": 5,
+  "seed": 0,
+  "split_seed": null,
+  "support_image_frac": null,
+  "category_ids": null,
+  "categories": [
+    {
+      "id": 1,
+      "name": "fish",
+      "supercategory": "none"
+    }
+  ],
+  "cat_names_csv": "fish",
+  "category_num": 1,
+  "ann_counts_by_category_id": {
+    "1": 5
+  },
+  "n_support_annotations": 5,
+  "n_support_images": 5,
+  "n_test_images": 909,
+  "n_test_annotations": 3029,
+  "support_has_segmentation_for_all_anns": false,
+  "images_dir": "datasets/CDFSOD/FISH",
+  "hashes": {
+    "support.json": "9e77696adca7a0a68178a7c3cc1e8220d5d2ac9fea67374f521eb9d6e658de10",
+    "test_gt.json": "3438c8edf987d5cf651dc71facca95f5451cf5f126fc4b24598d4b913b4ee63c"
+  },
+  "selected_ann_ids": [
+    8439,
+    8431,
+    2197,
+    9032,
+    8913
+  ],
+  "files": {
+    "support": "support.json",
+    "support_for_nttt": "support.json",
+    "test_gt": "test_gt.json",
+    "images_symlink": "images"
+  }
+}

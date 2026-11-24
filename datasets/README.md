@@ -22,7 +22,19 @@ notes before public release.
 ## UTAS sponges (`utas_sponges_20054`)
 
 Annotations and images are obtained from Squidle (annotation set 20054).
+Place the COCO export as:
+
+```
+datasets/utas_sponges_20054/
+├── annotations/annotations_coco.json
+└── images/
+```
+
+`configs/fsod_eval/episodic_utas_sponges_20054.yaml` and the episode
+packages' `images_dir` (`datasets/utas_sponges_20054/images`) point at these
+locations; for single-package runs pass
+`--images-dir datasets/utas_sponges_20054/images`.
+
 TODO (Heather): add step-by-step Squidle export/download instructions here
-before public release — which set to export, COCO export options, and where
-to place the downloaded images so `episode_packages/utas_sponges_20054/`
-resolves them.
+before public release — which set to export, COCO export options, and how
+to download the image files.

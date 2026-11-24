@@ -1,0 +1,110 @@
+{
+  "info": {},
+  "licenses": [],
+  "categories": [
+    {
+      "id": 1,
+      "name": "fish",
+      "supercategory": "none"
+    }
+  ],
+  "images": [
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 930,
+      "file_name": "train/7463_F7_f000006.jpg"
+    },
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 1892,
+      "file_name": "train/9870_Gerres_f000022.jpg"
+    },
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 1900,
+      "file_name": "train/9870_Gerres_f000031.jpg"
+    },
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 2244,
+      "file_name": "train/9866_acanthopagrus_palmaris_f000080.jpg"
+    },
+    {
+      "height": 1080,
+      "width": 1920,
+      "id": 2363,
+      "file_name": "train/9866_acanthopagrus_palmaris_f000406.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "iscrowd": 0,
+      "image_id": 1900,
+      "bbox": [
+        495.5,
+        366.0,
+        179.0,
+        80.0
+      ],
+      "area": 14320.0,
+      "category_id": 1,
+      "id": 8439
+    },
+    {
+      "iscrowd": 0,
+      "image_id": 1892,
+      "bbox": [
+        380.0,
+        382.5,
+        168.0,
+        89.0
+      ],
+      "area": 14952.0,
+      "category_id": 1,
+      "id": 8431
+    },
+    {
+      "iscrowd": 0,
+      "image_id": 930,
+      "bbox": [
+        76.5,
+        501.5,
+        285.0,
+        121.0
+      ],
+      "area": 34485.0,
+      "category_id": 1,
+      "id": 2197
+    },
+    {
+      "iscrowd": 0,
+      "image_id": 2363,
+      "bbox": [
+        1370.0,
+        297.5,
+        248.00000000000003,
+        249.00000000000003
+      ],
+      "area": 61752.000000000015,
+      "category_id": 1,
+      "id": 9032
+    },
+    {
+      "iscrowd": 0,
+      "image_id": 2244,
+      "bbox": [
+        184.5,
+        345.0,
+        465.0,
+        324.0
+      ],
+      "area": 150660.0,
+      "category_id": 1,
+      "id": 8913
+    }
+  ]
+}

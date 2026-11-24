@@ -1,0 +1,254 @@
+{
+  "schema": "fsod_eval_episode_packages_index_v1",
+  "dataset": "utas_sponges_20054",
+  "n_packages": 30,
+  "packages": [
+    {
+      "k_shot": 10,
+      "seed": 42,
+      "package_dir": "episode_packages/utas_sponges_20054/k10_seed42",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "83f8bb8083313390e803d7dedeb2a8c12d5e5e6b5d7368a6f8ad8ed577c62ebd",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 10,
+      "seed": 43,
+      "package_dir": "episode_packages/utas_sponges_20054/k10_seed43",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "e4cbbfff8ae04112174be8112a5f037cabe016dc16a5641ac9c474f1c7850f46",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 10,
+      "seed": 44,
+      "package_dir": "episode_packages/utas_sponges_20054/k10_seed44",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "0811a15f401333c8e08cc955e0ca424cefcee7e7bed5d8455a9a08521ddfdad1",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 10,
+      "seed": 45,
+      "package_dir": "episode_packages/utas_sponges_20054/k10_seed45",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "047e4683f96d343a1230aa2974e9a3cfadcfd32f8459b94c528010c12759c9df",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 10,
+      "seed": 46,
+      "package_dir": "episode_packages/utas_sponges_20054/k10_seed46",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "710194b3e375cbeb14052bf0ede7fe44bff6a55f67e15ecb429fae6f1a4d0544",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 15,
+      "seed": 42,
+      "package_dir": "episode_packages/utas_sponges_20054/k15_seed42",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "0e93b95675932312102c1f746f942417b9add2fc5506c0bd3554f6afd3689844",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 15,
+      "seed": 43,
+      "package_dir": "episode_packages/utas_sponges_20054/k15_seed43",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "c34dfa3b482857ff12252c8fa5c15a8cc9b3c1696826bc85f95ffd4a4d60ee3e",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 15,
+      "seed": 44,
+      "package_dir": "episode_packages/utas_sponges_20054/k15_seed44",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "68e23aad07b4885b54a4a7c44a1fed1d4bc4ae0fca328dd47488765f750481b7",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 15,
+      "seed": 45,
+      "package_dir": "episode_packages/utas_sponges_20054/k15_seed45",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "ce8778948d2c81584e1202d68549763e2486c4ed31ad3a66a9e06caf319ea41b",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 15,
+      "seed": 46,
+      "package_dir": "episode_packages/utas_sponges_20054/k15_seed46",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "d0adc227c639237e6d94e43dec1862dc17951cde6558d9562c4f6f30da444d6a",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 1,
+      "seed": 42,
+      "package_dir": "episode_packages/utas_sponges_20054/k1_seed42",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "3533a37e619790bf95bd421acd6e5b4dc574b5daefb40ca915ed47fd09122d99",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 1,
+      "seed": 43,
+      "package_dir": "episode_packages/utas_sponges_20054/k1_seed43",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "9614306585cd804421b63fb2801d5aa2dae07f5a9bc038487be6ab816ad87abb",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 1,
+      "seed": 44,
+      "package_dir": "episode_packages/utas_sponges_20054/k1_seed44",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "cfd2fbf8e20141237f57133d296e22873ba545b72b833539093694d650d1d5bd",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 1,
+      "seed": 45,
+      "package_dir": "episode_packages/utas_sponges_20054/k1_seed45",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "5dc954d5323d115a75a44f27a765e64fbcbd47cf5e317be682d3a9e06e699ce1",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 1,
+      "seed": 46,
+      "package_dir": "episode_packages/utas_sponges_20054/k1_seed46",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "623239cb00c0b5df2350df3f954900f2ac7c6e7cb9e73b7f1acb2e2236013899",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 20,
+      "seed": 42,
+      "package_dir": "episode_packages/utas_sponges_20054/k20_seed42",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "8d55bf1b2fcb06264125723b4d18382f78472f0940d077a831e64c1df9c720f6",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 20,
+      "seed": 43,
+      "package_dir": "episode_packages/utas_sponges_20054/k20_seed43",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "6c80752c40af97c5b9e917540acea64b8a5c253830a80472a3da0ad2e88f95eb",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 20,
+      "seed": 44,
+      "package_dir": "episode_packages/utas_sponges_20054/k20_seed44",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "19a781fa2ac351c2369b7308ebf6d54ecc98781f17c5fecde83f6a6f89c7d9b9",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 20,
+      "seed": 45,
+      "package_dir": "episode_packages/utas_sponges_20054/k20_seed45",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "26fe66c9f038048e202b9ca29e8d0f75dadc1e3b2482a04dd1aa302a7363e385",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 20,
+      "seed": 46,
+      "package_dir": "episode_packages/utas_sponges_20054/k20_seed46",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "861d5d3ac1ba9b95522e4ab6a8be7b4564727613fa35e9aeb0f99456408d7f37",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 30,
+      "seed": 42,
+      "package_dir": "episode_packages/utas_sponges_20054/k30_seed42",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "e742fd66eed9414aaad44b59a2dda8f780e958e9b834b34a538bcf078c57c927",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 30,
+      "seed": 43,
+      "package_dir": "episode_packages/utas_sponges_20054/k30_seed43",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "b8069e82aa5cf1a3ac94bcd0bd09d45d3f7507a5a724f00b5ee7ef460ccb4593",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 30,
+      "seed": 44,
+      "package_dir": "episode_packages/utas_sponges_20054/k30_seed44",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "d1280ac5e02e69d0784a29f0eaedbb386f2f3835e4630d8c6ffe1fd4c13d86a6",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 30,
+      "seed": 45,
+      "package_dir": "episode_packages/utas_sponges_20054/k30_seed45",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "12b9a7efe657f1945f918da7a4931bb0e758579a3444a3e401bc70daa6320c9f",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 30,
+      "seed": 46,
+      "package_dir": "episode_packages/utas_sponges_20054/k30_seed46",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "8152f7063d8ec29df212316362202597f385007bfa2b2f80fb8448d66ecc9ac2",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 5,
+      "seed": 42,
+      "package_dir": "episode_packages/utas_sponges_20054/k5_seed42",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "725a5606399d11dd080c83c9341df1bcb1a44fc0e30ba266a0fa2c3cb42c3ae5",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 5,
+      "seed": 43,
+      "package_dir": "episode_packages/utas_sponges_20054/k5_seed43",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "3e157a57241a72a89e8f4497d57949c2cd4ca3f8b9e540778b6769d7ab18ca2b",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 5,
+      "seed": 44,
+      "package_dir": "episode_packages/utas_sponges_20054/k5_seed44",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "c58663163efe34a198b891352e46dd952eba2768e88a762c4110d3f6c45c3e60",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 5,
+      "seed": 45,
+      "package_dir": "episode_packages/utas_sponges_20054/k5_seed45",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "eb9d6f4e2d37b4f3ee7ccd4630e866d3e6f06b34a3d9cc7fc348d099c2950c4f",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    },
+    {
+      "k_shot": 5,
+      "seed": 46,
+      "package_dir": "episode_packages/utas_sponges_20054/k5_seed46",
+      "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+      "support_sha256": "e188c181050598414c69d18dd0cfc045359a0cce6978434f577b5a57264d6ecf",
+      "test_gt_sha256": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    }
+  ],
+  "split_digest": {
+    "split_dir": "episode_packages/utas_sponges_20054/split",
+    "hashes": {
+      "support_pool.json": "636236890f5ec1f18ea01793c67c02ac7de3ed27883e01cfc614c809518702ff",
+      "test_gt.json": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schema": "fsod_eval_episode_package_v1",
+  "prepared_without_sam3": true,
+  "staging_dir": "episode_packages/cdfsod_neu_det/_staging",
+  "method": "sampled",
+  "k_shot": 10,
+  "seed": 0,
+  "split_seed": null,
+  "support_image_frac": null,
+  "category_ids": null,
+  "categories": [
+    {
+      "id": 1,
+      "name": "crazing",
+      "supercategory": "none"
+    },
+    {
+      "id": 2,
+      "name": "inclusion",
+      "supercategory": "none"
+    },
+    {
+      "id": 3,
+      "name": "patches",
+      "supercategory": "none"
+    },
+    {
+      "id": 4,
+      "name": "pitted_surface",
+      "supercategory": "none"
+    },
+    {
+      "id": 5,
+      "name": "rolled-in_scale",
+      "supercategory": "none"
+    },
+    {
+      "id": 6,
+      "name": "scratches",
+      "supercategory": "none"
+    }
+  ],
+  "cat_names_csv": "crazing,inclusion,patches,pitted_surface,rolled-in_scale,scratches",
+  "category_num": 6,
+  "ann_counts_by_category_id": {
+    "1": 10,
+    "2": 10,
+    "3": 10,
+    "4": 10,
+    "5": 10,
+    "6": 10
+  },
+  "n_support_annotations": 60,
+  "n_support_images": 60,
+  "n_test_images": 360,
+  "n_test_annotations": 834,
+  "support_has_segmentation_for_all_anns": false,
+  "images_dir": "datasets/CDFSOD/NEU-DET",
+  "hashes": {
+    "support.json": "086de6a9b47661ff90c86556af395141f3c914d8f6c824a3ce339c2a0cf590ad",
+    "test_gt.json": "38c75ebc355d0191e2fbf5b7820445d7dc9d80561b979a317778bac23f50e3ca"
+  },
+  "selected_ann_ids": [
+    1648,
+    3768,
+    2789,
+    844,
+    3313,
+    2140,
+    1822,
+    832,
+    835,
+    4146,
+    1688,
+    2104,
+    1842,
+    2474,
+    854,
+    2512,
+    3521,
+    2489,
+    1354,
+    916,
+    2649,
+    3219,
+    1222,
+    1157,
+    2961,
+    3767,
+    2652,
+    1163,
+    643,
+    3544,
+    4053,
+    2401,
+    1242,
+    1960,
+    2761,
+    191,
+    2823,
+    1004,
+    2798,
+    3777,
+    1572,
+    1548,
+    2282,
+    2570,
+    4158,
+    3921,
+    4152,
+    2556,
+    1535,
+    479,
+    2611,
+    1054,
+    3194,
+    256,
+    4175,
+    2355,
+    2372,
+    3717,
+    795,
+    1595
+  ],
+  "files": {
+    "support": "support.json",
+    "support_for_nttt": "support.json",
+    "test_gt": "test_gt.json",
+    "images_symlink": "images"
+  }
+}

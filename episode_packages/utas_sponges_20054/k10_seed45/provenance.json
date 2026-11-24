@@ -1,0 +1,100 @@
+{
+  "schema": "fsod_eval_episode_package_v1",
+  "prepared_without_sam3": true,
+  "staging_dir": "episode_packages/utas_sponges_20054/_staging",
+  "method": "sampled",
+  "k_shot": 10,
+  "seed": 45,
+  "allow_k_mismatch": false,
+  "split_seed": 42,
+  "support_image_frac": 0.3,
+  "category_ids": null,
+  "categories": [
+    {
+      "id": 1,
+      "name": "Massive Purple",
+      "supercategory": ""
+    },
+    {
+      "id": 2,
+      "name": "Fan Pink",
+      "supercategory": ""
+    },
+    {
+      "id": 3,
+      "name": "Cup Yellow",
+      "supercategory": ""
+    },
+    {
+      "id": 4,
+      "name": "Cup Black Smooth",
+      "supercategory": ""
+    }
+  ],
+  "cat_names_csv": "Massive Purple,Fan Pink,Cup Yellow,Cup Black Smooth",
+  "category_num": 4,
+  "ann_counts_by_category_id": {
+    "1": 10,
+    "2": 10,
+    "3": 10,
+    "4": 10
+  },
+  "n_support_annotations": 40,
+  "n_support_images": 27,
+  "n_test_images": 744,
+  "n_test_annotations": 278,
+  "support_has_segmentation_for_all_anns": true,
+  "images_dir": "datasets/utas_sponges_20054/images",
+  "hashes": {
+    "support.json": "047e4683f96d343a1230aa2974e9a3cfadcfd32f8459b94c528010c12759c9df",
+    "test_gt.json": "44e1cb8c51ab5803bea7e255e804ccb2c818119055ac20b1df733c844d787020"
+  },
+  "selected_ann_ids": [
+    179,
+    137,
+    174,
+    220,
+    322,
+    320,
+    121,
+    176,
+    340,
+    212,
+    273,
+    323,
+    23,
+    295,
+    188,
+    386,
+    52,
+    41,
+    61,
+    59,
+    19,
+    13,
+    27,
+    331,
+    70,
+    286,
+    51,
+    108,
+    270,
+    16,
+    305,
+    315,
+    100,
+    334,
+    30,
+    25,
+    311,
+    314,
+    338,
+    239
+  ],
+  "files": {
+    "support": "support.json",
+    "support_for_nttt": "support_with_segm.json",
+    "test_gt": "test_gt.json",
+    "images_symlink": "images"
+  }
+}

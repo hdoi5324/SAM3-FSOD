@@ -1,0 +1,38 @@
+{
+  "schema": "fsod_eval_episode_packages_index_v1",
+  "dataset": "cdfsod_clipart1k",
+  "n_packages": 3,
+  "packages": [
+    {
+      "k_shot": 10,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_clipart1k/k10_seed0",
+      "cat_names_csv": "sheep,chair,boat,bottle,diningtable,sofa,cow,motorbike,car,aeroplane,cat,train,person,bicycle,pottedplant,bird,dog,bus,tvmonitor,horse",
+      "support_sha256": "5c3fb31d1b1e3eb4639b991a3a25074465043b7ff37850040e89f132607e2efa",
+      "test_gt_sha256": "20897977a5c280479fe842b19f63caa2feabfd47dfb612dde5ca4ae12d721ce8"
+    },
+    {
+      "k_shot": 1,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_clipart1k/k1_seed0",
+      "cat_names_csv": "sheep,chair,boat,bottle,diningtable,sofa,cow,motorbike,car,aeroplane,cat,train,person,bicycle,pottedplant,bird,dog,bus,tvmonitor,horse",
+      "support_sha256": "76f9bfe3b0c3be7328f1ef15df38a6aee84e5050805d7a96af913f95f432cf18",
+      "test_gt_sha256": "20897977a5c280479fe842b19f63caa2feabfd47dfb612dde5ca4ae12d721ce8"
+    },
+    {
+      "k_shot": 5,
+      "seed": 0,
+      "package_dir": "episode_packages/cdfsod_clipart1k/k5_seed0",
+      "cat_names_csv": "sheep,chair,boat,bottle,diningtable,sofa,cow,motorbike,car,aeroplane,cat,train,person,bicycle,pottedplant,bird,dog,bus,tvmonitor,horse",
+      "support_sha256": "082466fa3fe9610b00d1c5c32d7321cdb742d8d2b82391a3178395ee76764584",
+      "test_gt_sha256": "20897977a5c280479fe842b19f63caa2feabfd47dfb612dde5ca4ae12d721ce8"
+    }
+  ],
+  "split_digest": {
+    "split_dir": "episode_packages/cdfsod_clipart1k/split",
+    "hashes": {
+      "support_pool.json": "6df652584d19bd81555493311c2235d554254323d59c5ecb69f6d025c81f5f06",
+      "test_gt.json": "e789fd57d20f855283c1b260a35dc8ca9582896578dd56acc6f206672b4b3be0"
+    }
+  }
+}

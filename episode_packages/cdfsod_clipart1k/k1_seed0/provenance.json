@@ -1,0 +1,175 @@
+{
+  "schema": "fsod_eval_episode_package_v1",
+  "prepared_without_sam3": true,
+  "staging_dir": "episode_packages/cdfsod_clipart1k/_staging",
+  "method": "sampled",
+  "k_shot": 1,
+  "seed": 0,
+  "split_seed": null,
+  "support_image_frac": null,
+  "category_ids": null,
+  "categories": [
+    {
+      "id": 1,
+      "name": "sheep",
+      "supercategory": "none"
+    },
+    {
+      "id": 2,
+      "name": "chair",
+      "supercategory": "none"
+    },
+    {
+      "id": 3,
+      "name": "boat",
+      "supercategory": "none"
+    },
+    {
+      "id": 4,
+      "name": "bottle",
+      "supercategory": "none"
+    },
+    {
+      "id": 5,
+      "name": "diningtable",
+      "supercategory": "none"
+    },
+    {
+      "id": 6,
+      "name": "sofa",
+      "supercategory": "none"
+    },
+    {
+      "id": 7,
+      "name": "cow",
+      "supercategory": "none"
+    },
+    {
+      "id": 8,
+      "name": "motorbike",
+      "supercategory": "none"
+    },
+    {
+      "id": 9,
+      "name": "car",
+      "supercategory": "none"
+    },
+    {
+      "id": 10,
+      "name": "aeroplane",
+      "supercategory": "none"
+    },
+    {
+      "id": 11,
+      "name": "cat",
+      "supercategory": "none"
+    },
+    {
+      "id": 12,
+      "name": "train",
+      "supercategory": "none"
+    },
+    {
+      "id": 13,
+      "name": "person",
+      "supercategory": "none"
+    },
+    {
+      "id": 14,
+      "name": "bicycle",
+      "supercategory": "none"
+    },
+    {
+      "id": 15,
+      "name": "pottedplant",
+      "supercategory": "none"
+    },
+    {
+      "id": 16,
+      "name": "bird",
+      "supercategory": "none"
+    },
+    {
+      "id": 17,
+      "name": "dog",
+      "supercategory": "none"
+    },
+    {
+      "id": 18,
+      "name": "bus",
+      "supercategory": "none"
+    },
+    {
+      "id": 19,
+      "name": "tvmonitor",
+      "supercategory": "none"
+    },
+    {
+      "id": 20,
+      "name": "horse",
+      "supercategory": "none"
+    }
+  ],
+  "cat_names_csv": "sheep,chair,boat,bottle,diningtable,sofa,cow,motorbike,car,aeroplane,cat,train,person,bicycle,pottedplant,bird,dog,bus,tvmonitor,horse",
+  "category_num": 20,
+  "ann_counts_by_category_id": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1,
+    "16": 1,
+    "17": 1,
+    "18": 1,
+    "19": 1,
+    "20": 1
+  },
+  "n_support_annotations": 20,
+  "n_support_images": 20,
+  "n_test_images": 500,
+  "n_test_annotations": 1526,
+  "support_has_segmentation_for_all_anns": false,
+  "images_dir": "datasets/CDFSOD/clipart1k",
+  "hashes": {
+    "support.json": "76f9bfe3b0c3be7328f1ef15df38a6aee84e5050805d7a96af913f95f432cf18",
+    "test_gt.json": "20897977a5c280479fe842b19f63caa2feabfd47dfb612dde5ca4ae12d721ce8"
+  },
+  "selected_ann_ids": [
+    228,
+    54,
+    454,
+    160,
+    997,
+    1516,
+    83,
+    515,
+    137,
+    56,
+    1123,
+    53,
+    16,
+    852,
+    301,
+    180,
+    2042,
+    366,
+    902,
+    300
+  ],
+  "files": {
+    "support": "support.json",
+    "support_for_nttt": "support.json",
+    "test_gt": "test_gt.json",
+    "images_symlink": "images"
+  }
+}

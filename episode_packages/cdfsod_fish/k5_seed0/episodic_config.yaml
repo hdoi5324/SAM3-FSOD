@@ -1,0 +1,23 @@
+dataset:
+  images_dir: datasets/CDFSOD/FISH
+  support_image_subdir: train
+  support_pool: datasets/CDFSOD/FISH/annotations/5_shot.json
+  test_gt: datasets/CDFSOD/FISH/annotations/test.json
+  test_image_subdir: test
+evaluate:
+  iou_types:
+  - bbox
+  k_shots:
+  - 5
+  resume: true
+  seeds:
+  - 0
+  support_geometry: bbox
+method_configs:
+- configs/fsod_eval/method_sam3_mean_ex_embed_per_image.yaml
+output_dir: ./outputs/fsod_eval
+run_id: fish_5shot
+wandb:
+  enabled: false
+  entity: null
+  project: sam3-fsod
