@@ -30,31 +30,37 @@ already point at these locations.
 ## UTAS sponges (`utas_sponges_20054`)
 
 The annotations are committed in this repo (exported from Squidle
-annotation set 20054):
+annotation set 20054). Alternatively, the annotations and images can be
+downloaded directly from [Squidle+](https://squidle.org) following the
+instructions in the SQUIDLE+ wiki, e.g.
+[Downloading media](https://squidle.org/wiki/instructions_and_tutorials/download_media_objects)
+(see the [wiki index](https://squidle.org/wiki) for the annotation-export
+guides):
 
 ```
 datasets/utas_sponges_20054/
 ├── annotations/annotations_coco.json   # committed (790 images, 377 anns)
+├── media_collection.csv                # committed (per-image download URLs)
 └── images/                             # downloaded (see below, not in git)
 ```
 
-The images are hosted on Squidle and are not in git. To fetch them, save a
-list of download links for the set's media (a CSV with a `url` column, or a
-text file with one URL per line ending in the image file name) and run:
+The images themselves are hosted publicly on the IMOS S3 bucket and are
+not in git. The per-image download links are committed in
+`media_collection.csv` (Squidle media collection export for this set:
+`id` = Squidle media id, `key` = file stem, `path_best` = download URL,
+plus pose metadata), so fetching the images is just:
 
 ```bash
-python scripts/download_utas_images.py --list ~/image_urls.csv
+python scripts/download_utas_images.py
 ```
 
-The script downloads exactly the images named in `annotations_coco.json`
-into `datasets/utas_sponges_20054/images/`, skips files already present
-(re-runs resume), and reports any annotated images still missing at the
-end. Don't commit the link list if the URLs are signed or carry tokens.
+The script downloads exactly the 790 images named in
+`annotations_coco.json` into `datasets/utas_sponges_20054/images/`, skips
+files already present (re-runs resume), and reports any annotated images
+still missing at the end. (Other link lists — CSV with a URL column, or one
+URL per line — can be passed with `--list`.)
 
 `configs/fsod_eval/episodic_utas_sponges_20054.yaml` and the episode
 packages' `images_dir` (`datasets/utas_sponges_20054/images`) point at
 these locations; for single-package runs pass
 `--images-dir datasets/utas_sponges_20054/images`.
-
-TODO (Heather): document how to obtain the link list from Squidle
-(which export/media query produces per-image download URLs).

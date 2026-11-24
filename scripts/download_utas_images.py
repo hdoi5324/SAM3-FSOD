@@ -7,19 +7,24 @@ committed COCO annotations, so the result lines up with
 ``episode_packages/utas_sponges_20054/`` and
 ``configs/fsod_eval/episodic_utas_sponges_20054.yaml``.
 
-The link list can be either:
+The link list defaults to the committed
+``datasets/utas_sponges_20054/media_collection.csv`` (Squidle media
+collection export; public IMOS S3 links in its ``path_best`` column, one row
+per annotated image), so a fresh clone can simply run the script with no
+arguments. Other lists are accepted too:
 
-* a CSV with a ``url`` column (and optionally a ``file_name`` column), or
+* a CSV with a ``url`` (or ``path_best``/``path``/``link``) column, and
+  optionally a ``file_name`` column, or
 * a plain text file, one URL per line (the file name is taken from the URL
   path, so links should end in the image file name, e.g. ``.../PR_20161013_012603_761_LC16.jpg``).
 
-Do not commit the link list if the URLs are signed/expiring or carry tokens.
+Do not commit link lists whose URLs are signed/expiring or carry tokens.
 
 Usage::
 
-    python scripts/download_utas_images.py --list ~/image_urls.csv
-    python scripts/download_utas_images.py --list ~/image_urls.txt --dry-run
-    python scripts/download_utas_images.py --list ~/image_urls.csv --workers 16
+    python scripts/download_utas_images.py
+    python scripts/download_utas_images.py --list ~/other_urls.txt --dry-run
+    python scripts/download_utas_images.py --workers 16
 
 Existing non-empty files are skipped (re-runs resume where they left off).
 Stdlib only -- no extra dependencies.
@@ -37,7 +42,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlparse
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_LIST = REPO_ROOT / "datasets/utas_sponges_20054/image_urls.csv"
+DEFAULT_LIST = REPO_ROOT / "datasets/utas_sponges_20054/media_collection.csv"
 DEFAULT_ANNOTATIONS = REPO_ROOT / "datasets/utas_sponges_20054/annotations/annotations_coco.json"
 DEFAULT_OUT_DIR = REPO_ROOT / "datasets/utas_sponges_20054/images"
 
@@ -49,10 +54,12 @@ def read_link_list(path: Path) -> dict[str, str]:
         with path.open(newline="", encoding="utf-8") as f:
             reader = csv.DictReader(f)
             fields = {name.lower(): name for name in reader.fieldnames or []}
-            if "url" not in fields:
-                raise SystemExit(f"{path}: CSV needs a 'url' column (found {reader.fieldnames})")
+            url_field = next((fields[a] for a in ("url", "path_best", "path", "link", "href")
+                              if a in fields), None)
+            if url_field is None:
+                raise SystemExit(f"{path}: CSV needs a url/path_best column (found {reader.fieldnames})")
             for row in reader:
-                url = (row[fields["url"]] or "").strip()
+                url = (row[url_field] or "").strip()
                 if not url:
                     continue
                 name = ""
