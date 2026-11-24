@@ -151,3 +151,11 @@ machine-readable citation:
 Licensed under the Apache License, Version 2.0 (see `LICENSE`). SAM3 and
 DINOv2 are distributed under their own licences by Meta AI; dataset licences
 are described in `datasets/README.md`.
+
+## Acknowledgements
+
+**Sponges.** The imagery and associated annotations used in this study were
+accessed through the Squidle+ platform, supported by the Understanding of
+Marine Imagery (UMI) Sub-Facility. Data were sourced from Australia’s
+Integrated Marine Observing System (IMOS) – IMOS is enabled by the National
+Collaborative Research Infrastructure Strategy (NCRIS).
