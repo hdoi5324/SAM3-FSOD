@@ -5,8 +5,17 @@ images must be obtained separately and placed so the paths below resolve.
 
 ## CDFSOD (ArTaxOr, Clipart1k, DIOR, FISH, NEU-DET, UODD)
 
-Download the CDFSOD benchmark from its official release and unpack each
-dataset as:
+Download the target datasets from the official CDFSOD benchmark
+(Fu et al., *Cross-Domain Few-Shot Object Detection via Enhanced Open-Set
+Object Detector*, ECCV 2024):
+<https://github.com/lovelyqian/CDFSOD-benchmark> — its README links the
+dataset archives (Google Drive / Baidu Pan), including the
+`{1,5,10}_shot.json` splits used here (their "DeepFish" is `FISH` here).
+Please cite the benchmark and the original dataset papers if you use them.
+The benchmark repository is Apache-2.0, but the underlying datasets retain
+their own licences/terms — check each source before redistributing.
+
+Unpack each dataset as:
 
 ```
 datasets/CDFSOD/<DATASET>/          # e.g. datasets/CDFSOD/FISH
@@ -16,8 +25,7 @@ datasets/CDFSOD/<DATASET>/          # e.g. datasets/CDFSOD/FISH
 ```
 
 The episodic configs (`configs/fsod_eval/episodic_*_{1,5,10}shot.yaml`)
-already point at these locations. TODO: add exact download URL(s) and licence
-notes before public release.
+already point at these locations.
 
 ## UTAS sponges (`utas_sponges_20054`)
 

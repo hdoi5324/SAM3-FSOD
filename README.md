@@ -138,10 +138,10 @@ linked here on submission). Until then, please cite this repository — see
 machine-readable citation:
 
 ```bibtex
-@software{sam3fsod,
-  title  = {SAM3-FSOD: Few-Shot Object Detection with SAM3 Exemplar Prompts and DINOv2 Score Refinement},
-  author = {TODO},
-  url    = {TODO: add GitHub URL},
+@software{doig2026sam3fsod,
+  title  = {Reducing annotation effort of indicator morphospecies with SAM3-based training-free few-shot detection},
+  author = {Doig, Heather and Perkins, Nicholas and Williams, Stefan},
+  url    = {https://github.com/hdoi5324/SAM3-FSOD},
   year   = {2026}
 }
 ```
