@@ -30,6 +30,33 @@ shipped, so they verify byte-for-byte.
 Images are not included; see `../datasets/README.md`. Method outputs
 (`*_work/` directories) are never committed here.
 
+## Using these packages in your own code
+
+Each episode directory is self-contained — you don't need anything else in
+this repo to use an episode. All files are standard COCO format:
+
+```python
+from pycocotools.coco import COCO
+
+support = COCO("episode_packages/cdfsod_uodd/k5_seed0/support.json")
+test = COCO("episode_packages/cdfsod_uodd/k5_seed0/test_gt.json")
+print([c["name"] for c in test.loadCats(test.getCatIds())])
+```
+
+* `images[].file_name` is relative to the dataset image root
+  (`datasets/CDFSOD/UODD` for UODD, `datasets/utas_sponges_20054/images`
+  for UTAS — see `../datasets/README.md`), e.g. `test/000010.jpg`.
+* `support.json` and `support_with_segm.json` contain the same annotations;
+  the latter retains polygon `segmentation`s where the source dataset has
+  them, while `support.json` may have them emptied (for bbox-only use).
+  For UTAS the two files are identical.
+* Category IDs follow each source dataset's convention (e.g. 0-based for
+  UODD, 1-based for UTAS); names/IDs for an episode are listed in its
+  `provenance.json` (`categories`, `cat_names_csv`).
+* To build new episodes at other \(k\)/seeds, sample from
+  `<dataset>/split/support_pool.json` against `<dataset>/split/test_gt.json`
+  (see `split_manifest.json` for how the split was made).
+
 Packages are produced from the canonical repo with
 `scripts/strip_episode_packages.py` (see `../ARCHITECTURE.md`); do not edit
 them here by hand.
