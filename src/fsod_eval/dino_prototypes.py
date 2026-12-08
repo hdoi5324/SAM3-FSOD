@@ -198,7 +198,7 @@ def coco_segmentation_to_mask(
                 rings.append(list(map(float, ring)))
     if not rings:
         return None
-    from fss_eval.masks import polygons_to_binary_mask
+    from sam3_exemplar.masks import polygons_to_binary_mask
 
     return polygons_to_binary_mask(rings, height, width)
 

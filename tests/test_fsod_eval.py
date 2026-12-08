@@ -510,6 +510,22 @@ def test_norm_geometry_mask_polygon_and_bbox():
     assert bbox[0, 0] == 0
 
 
+def test_support_ann_to_mask_polygon_and_bbox_fallback():
+    from fsod_eval.dino_prototypes import support_ann_to_mask
+
+    ann = {
+        "bbox": [0.0, 0.0, 10.0, 10.0],
+        "segmentation": [[0.0, 0.0, 4.0, 0.0, 4.0, 4.0, 0.0, 4.0]],
+    }
+    poly_mask = support_ann_to_mask(ann, height=10, width=10, prefer_polygon=True)
+    assert poly_mask.shape == (10, 10)
+    assert poly_mask[:4, :4].sum() == 16
+    assert poly_mask[6:, 6:].sum() == 0
+
+    bbox_mask = support_ann_to_mask(ann, height=10, width=10, prefer_polygon=False)
+    assert bbox_mask.sum() == 100
+
+
 def test_build_prototypes_from_exemplar_dict(monkeypatch):
     import torch
     from PIL import Image

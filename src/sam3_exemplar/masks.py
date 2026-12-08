@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from typing import Sequence
+
 import cv2
 import numpy as np
 from shapely import Polygon
@@ -77,6 +79,37 @@ def primary_mask_polygon(mask, tolerance: float = 2.0) -> list[list[float]] | No
     poly = cv2.approxPolyDP(contour, epsilon=tolerance, closed=True)
     points = poly.reshape(-1, 2).tolist()
     return points if len(points) >= 3 else None
+
+
+def polygons_to_binary_mask(
+    polygons: Sequence[Sequence[float]],
+    height: int,
+    width: int,
+) -> np.ndarray:
+    """Rasterize COCO flat-ring polygons ``[[x0,y0,x1,y1,...], ...]`` into a binary mask.
+
+    Uses pycocotools if available (matches COCO decoding); falls back to cv2.fillPoly.
+    """
+    height = int(height)
+    width = int(width)
+    rings = [list(map(float, ring)) for ring in polygons if ring is not None and len(ring) >= 6]
+    if not rings:
+        return np.zeros((height, width), dtype=np.uint8)
+
+    try:
+        from pycocotools import mask as mask_utils
+
+        rles = mask_utils.frPyObjects(rings, height, width)
+        rle = mask_utils.merge(rles)
+        decoded = mask_utils.decode(rle)
+        return (decoded > 0).astype(np.uint8)
+    except Exception:
+        pass
+
+    canvas = np.zeros((height, width), dtype=np.uint8)
+    polys = [np.array(r, dtype=np.int32).reshape(-1, 2) for r in rings]
+    cv2.fillPoly(canvas, polys, 1)
+    return canvas
 
 
 def normalized_point_to_pixel(x: float, y: float, width: int, height: int) -> tuple[int, int]:
