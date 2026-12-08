@@ -12,7 +12,7 @@ Few-shot object detection (FSOD) with [SAM3](https://github.com/facebookresearch
 exemplar prompts and DINOv2 prototype score refinement.
 
 Given a handful of annotated support examples (a *K-shot episode*), SAM3-FSOD
-detects every instance of the same class(es) in a set of query/test images —
+aims to detect every instance of the same class(es) in a set of query/test images —
 no training or fine-tuning required.
 
 > **Status:** public code release accompanying our journal paper.
